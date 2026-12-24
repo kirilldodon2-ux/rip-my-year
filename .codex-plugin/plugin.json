@@ -1,0 +1,38 @@
+{
+  "name": "rip-my-year",
+  "version": "1.0.0",
+  "description": "Turn anyone's year into a pack of sealed foil cards that tear open one by one, in one offline HTML file.",
+  "author": {
+    "name": "Kirill Dodon",
+    "url": "https://dodon.one"
+  },
+  "homepage": "https://github.com/kirilldodon2-ux/rip-my-year",
+  "repository": "https://github.com/kirilldodon2-ux/rip-my-year",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "year-in-review",
+    "recap",
+    "small-business",
+    "freelance",
+    "data-storytelling",
+    "cards",
+    "ascii",
+    "offline",
+    "html"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Rip My Year",
+    "shortDescription": "Anyone's year as sealed foil cards that tear open",
+    "longDescription": "Give your agent any files about your year. It finds the surprising facts, shows you the list, and builds a pack of foil cards in one HTML file that works offline. Every number is recounted from your files. Nothing is uploaded.",
+    "developerName": "Kirill Dodon",
+    "category": "Design",
+    "capabilities": [],
+    "websiteURL": "https://github.com/kirilldodon2-ux/rip-my-year",
+    "defaultPrompt": [
+      "Turn the files in this folder into cards about our year.",
+      "Make a year in review of my freelance work from this time log.",
+      "What was surprising about our café's year? Make it cards."
+    ]
+  }
+}

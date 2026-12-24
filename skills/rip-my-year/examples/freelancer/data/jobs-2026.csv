@@ -1,0 +1,138 @@
+date,job,asked_as,took_min
+2026-01-05,brochure,1 day,855
+2026-01-06,museum label,2 days,450
+2026-01-12,letter,5 min,220
+2026-01-14,museum label,1 day,1140
+2026-01-15,menu,5 min,12
+2026-01-20,brochure,1 day,250
+2026-01-27,museum label,5 min,35
+2026-01-27,website,half a day,460
+2026-01-30,website,2 days,765
+2026-02-03,brochure,1 day,1250
+2026-02-05,website,1 day,870
+2026-02-06,letter,2 days,550
+2026-02-15,brochure,2 days,1285
+2026-02-18,website,5 min,70
+2026-02-19,museum label,1 day,1230
+2026-02-23,website,5 min,20
+2026-02-25,museum label,1 day,875
+2026-02-28,website,5 min,45
+2026-03-03,museum label,2 days,880
+2026-03-05,museum label,5 min,15
+2026-03-05,manual,half a day,850
+2026-03-10,museum label,5 min,110
+2026-03-16,museum label,5 min,30
+2026-03-23,letter,2 days,530
+2026-03-24,website,half a day,590
+2026-03-25,manual,5 min,70
+2026-03-29,menu,5 min,25
+2026-03-29,manual,half a day,430
+2026-04-03,brochure,half a day,1065
+2026-04-05,manual,5 min,35
+2026-04-06,brochure,half a day,680
+2026-04-07,manual,1 day,605
+2026-04-08,menu,1 day,825
+2026-04-08,menu,2 days,1175
+2026-04-08,website,2 days,190
+2026-04-16,letter,5 min,90
+2026-04-17,manual,half a day,1250
+2026-04-18,manual,half a day,235
+2026-04-20,museum label,half a day,285
+2026-04-20,brochure,1 day,715
+2026-04-20,menu,half a day,1205
+2026-04-23,manual,2 days,725
+2026-04-24,website,half a day,605
+2026-04-29,brochure,half a day,160
+2026-04-29,letter,half a day,695
+2026-04-30,menu,half a day,1010
+2026-05-04,museum label,1 day,1270
+2026-05-05,website,5 min,40
+2026-05-07,menu,5 min,55
+2026-05-18,menu,5 min,110
+2026-05-26,website,half a day,1165
+2026-05-28,brochure,1 day,320
+2026-05-30,brochure,2 days,390
+2026-06-02,menu,half a day,1030
+2026-06-02,website,2 days,745
+2026-06-02,brochure,2 days,655
+2026-06-03,museum label,5 min,35
+2026-06-04,letter,half a day,250
+2026-06-06,letter,2 days,225
+2026-06-06,letter,2 days,220
+2026-06-18,menu,1 day,380
+2026-06-23,museum label,half a day,690
+2026-06-25,menu,5 min,35
+2026-07-02,manual,2 days,1135
+2026-07-11,website,half a day,1195
+2026-07-11,website,1 day,590
+2026-07-15,museum label,5 min,40
+2026-07-16,menu,5 min,55
+2026-07-21,manual,5 min,90
+2026-07-22,brochure,2 days,1365
+2026-07-22,brochure,2 days,435
+2026-07-23,manual,5 min,20
+2026-07-23,brochure,2 days,130
+2026-07-26,website,2 days,170
+2026-07-28,museum label,half a day,135
+2026-07-30,menu,2 days,770
+2026-08-04,website,2 days,1150
+2026-08-05,letter,1 day,760
+2026-08-05,letter,1 day,190
+2026-08-09,letter,half a day,540
+2026-08-11,museum label,1 day,505
+2026-08-14,menu,5 min,35
+2026-08-18,brochure,5 min,30
+2026-08-20,museum label,half a day,1015
+2026-08-20,website,1 day,195
+2026-08-25,website,half a day,385
+2026-08-27,letter,2 days,870
+2026-08-28,manual,5 min,30
+2026-08-28,menu,1 day,1160
+2026-09-01,menu,2 days,240
+2026-09-08,letter,5 min,40
+2026-09-14,manual,half a day,350
+2026-09-15,museum label,5 min,110
+2026-09-19,website,5 min,20
+2026-09-21,museum label,5 min,35
+2026-09-23,menu,2 days,225
+2026-10-01,menu,half a day,380
+2026-10-05,museum label,5 min,35
+2026-10-05,manual,half a day,1105
+2026-10-07,website,5 min,35
+2026-10-12,menu,2 days,550
+2026-10-16,manual,5 min,70
+2026-10-16,menu,2 days,275
+2026-10-16,manual,1 day,1065
+2026-10-17,menu,2 days,435
+2026-10-19,manual,5 min,45
+2026-10-19,menu,1 day,1075
+2026-10-19,brochure,2 days,1230
+2026-10-20,brochure,2 days,1130
+2026-10-21,manual,1 day,175
+2026-10-23,brochure,5 min,110
+2026-10-23,website,1 day,700
+2026-10-24,letter,2 days,940
+2026-10-25,manual,5 min,90
+2026-10-25,museum label,2 days,635
+2026-11-02,letter,5 min,35
+2026-11-03,manual,half a day,1220
+2026-11-04,brochure,1 day,605
+2026-11-04,menu,half a day,1395
+2026-11-05,website,2 days,785
+2026-11-08,menu,5 min,45
+2026-11-13,museum label,2 days,550
+2026-11-13,brochure,half a day,535
+2026-11-17,museum label,1 day,1250
+2026-11-20,website,5 min,40
+2026-11-20,brochure,half a day,1195
+2026-11-21,manual,5 min,20
+2026-11-22,menu,1 day,815
+2026-11-23,website,1 day,580
+2026-11-26,brochure,2 days,310
+2026-11-29,letter,5 min,20
+2026-11-30,brochure,half a day,1100
+2026-11-30,manual,half a day,510
+2026-12-03,museum label,2 days,1270
+2026-12-07,website,5 min,25
+2026-12-09,brochure,1 day,945
+2026-12-15,menu,1 day,340

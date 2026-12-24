@@ -1,0 +1,61 @@
+number,client,sent,days_to_pay,amount
+26-001,Lindqvist Museum,2026-01-14,0,1720
+26-002,Otto Fennel,2026-01-19,0,640
+26-003,Clara Winterbottom,2026-01-24,0,1130
+26-004,Lindqvist Museum,2026-01-29,14,1710
+26-005,Otto Fennel,2026-02-03,13,540
+26-006,Pump and Valve Works,2026-02-08,9,550
+26-007,Otto Fennel,2026-02-13,29,530
+26-008,Pump and Valve Works,2026-02-18,31,730
+26-009,Clara Winterbottom,2026-02-23,29,1690
+26-010,Bistro Ampersand,2026-02-28,22,1540
+26-011,Bistro Ampersand,2026-03-05,7,80
+26-012,Pump and Valve Works,2026-03-10,29,570
+26-013,Bistro Ampersand,2026-03-15,11,1610
+26-014,Lindqvist Museum,2026-03-20,11,1460
+26-015,Clara Winterbottom,2026-03-25,8,410
+26-016,Harbour Press,2026-03-30,10,2140
+26-017,Clara Winterbottom,2026-04-04,34,2260
+26-018,Bistro Ampersand,2026-04-09,30,2100
+26-019,Harbour Press,2026-04-14,94,1820
+26-020,Pump and Valve Works,2026-04-19,19,1510
+26-021,Pump and Valve Works,2026-04-24,17,1370
+26-022,Clara Winterbottom,2026-04-29,29,760
+26-023,Pump and Valve Works,2026-05-04,13,670
+26-024,Otto Fennel,2026-05-09,26,690
+26-025,Otto Fennel,2026-05-14,12,290
+26-026,Harbour Press,2026-05-19,39,220
+26-027,Harbour Press,2026-05-24,27,1560
+26-028,Otto Fennel,2026-05-29,4,300
+26-029,Clara Winterbottom,2026-06-03,34,2320
+26-030,Bistro Ampersand,2026-06-08,8,790
+26-031,Bistro Ampersand,2026-06-13,9,1230
+26-032,Pump and Valve Works,2026-06-18,31,1670
+26-033,Pump and Valve Works,2026-06-23,26,90
+26-034,Otto Fennel,2026-06-28,7,1060
+26-035,Otto Fennel,2026-07-03,32,1000
+26-036,Bistro Ampersand,2026-07-08,16,870
+26-037,Lindqvist Museum,2026-07-13,28,2220
+26-038,Bistro Ampersand,2026-07-18,33,1300
+26-039,Lindqvist Museum,2026-07-23,13,90
+26-040,Otto Fennel,2026-07-28,4,1640
+26-041,Otto Fennel,2026-08-02,36,890
+26-042,Bistro Ampersand,2026-08-07,26,1950
+26-043,Otto Fennel,2026-08-12,8,2340
+26-044,Bistro Ampersand,2026-08-17,24,1350
+26-045,Otto Fennel,2026-08-22,12,980
+26-046,Harbour Press,2026-08-27,29,2070
+26-047,Lindqvist Museum,2026-09-01,36,980
+26-048,Bistro Ampersand,2026-09-06,38,1970
+26-049,Bistro Ampersand,2026-09-11,17,970
+26-050,Bistro Ampersand,2026-09-16,35,2160
+26-051,Otto Fennel,2026-09-21,23,1170
+26-052,Lindqvist Museum,2026-09-26,29,820
+26-053,Clara Winterbottom,2026-10-01,7,150
+26-054,Harbour Press,2026-10-06,34,1300
+26-055,Otto Fennel,2026-10-11,32,2110
+26-056,Lindqvist Museum,2026-10-16,13,1610
+26-057,Pump and Valve Works,2026-10-21,15,380
+26-058,Clara Winterbottom,2026-10-26,29,1030
+26-059,Clara Winterbottom,2026-10-31,22,1280
+26-060,Clara Winterbottom,2026-11-05,6,100

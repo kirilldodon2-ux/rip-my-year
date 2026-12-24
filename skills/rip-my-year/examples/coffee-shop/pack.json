@@ -1,0 +1,361 @@
+{
+  "title": "Pigeon Hour",
+  "year": "2026",
+  "lang": "en",
+  "theme": "rose",
+  "cards": [
+    {
+      "ask": "Who is always first at the door?",
+      "big": "7:04",
+      "say": "Flat white, cinnamon bun. The same order opened the till on 230 mornings.",
+      "picture": {
+        "object": "cup"
+      },
+      "rows": [
+        {
+          "what": "Mornings we opened",
+          "value": "299",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "count": "days"
+          }
+        },
+        {
+          "what": "Began with a flat white and a cinnamon bun",
+          "value": "230",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "count": "days",
+            "where": {
+              "first_order": "flat white + cinnamon bun"
+            }
+          }
+        },
+        {
+          "what": "Commonest first receipt",
+          "value": "7:04",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "most": "first_receipt"
+          }
+        },
+        {
+          "what": "We unlock at",
+          "value": "7:00",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "We unlock at 7:00"
+          }
+        }
+      ],
+      "source": "Counted from the till, first receipt of every day, 5 January to 19 December."
+    },
+    {
+      "ask": "What did we bake that nobody wanted?",
+      "big": "4 slices",
+      "say": "of beetroot cake. We baked six of them and believed in every one.",
+      "picture": {
+        "object": "cake"
+      },
+      "rows": [
+        {
+          "what": "Beetroot cakes baked",
+          "value": "6",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "Beetroot cake, 26 January to 14 February. Baked 6 of them"
+          }
+        },
+        {
+          "what": "Slices cut",
+          "value": "48",
+          "proof": {
+            "calc": "6 * 8",
+            "file": "data/notes-2026.md",
+            "quote": "8 slices each"
+          }
+        },
+        {
+          "what": "Slices sold",
+          "value": "4",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "Sold 4 slices"
+          }
+        },
+        {
+          "what": "Slices the staff ate",
+          "value": "44",
+          "proof": {
+            "calc": "48 - 4",
+            "file": "data/notes-2026.md",
+            "quote": "Staff ate the rest"
+          }
+        },
+        {
+          "what": "Taken off the board",
+          "value": "14 February",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "26 January to 14 February"
+          }
+        }
+      ],
+      "source": "From the notebook by the till, 26 January to 14 February.",
+      "owner_said": "Yes, the cake was my idea"
+    },
+    {
+      "ask": "When did the whole town turn up?",
+      "big": "388",
+      "say": "cups on 7 March. It rained, and the library’s heating broke. The reading room moved in.",
+      "picture": {
+        "chart": "year",
+        "file": "data/till-days-2026.csv",
+        "date": "date",
+        "value": "cups",
+        "mark": "2026-03-07"
+      },
+      "rows": [
+        {
+          "what": "Cups on Saturday 7 March",
+          "value": "388",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "cell": "cups",
+            "where": {
+              "date": "2026-03-07"
+            }
+          }
+        },
+        {
+          "what": "Cups on a usual Saturday",
+          "value": "229",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "median": "cups",
+            "where": {
+              "date": "saturday"
+            }
+          }
+        },
+        {
+          "what": "Second busiest day",
+          "value": "303",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "max": "cups",
+            "where": {
+              "date": "!2026-03-07"
+            }
+          }
+        }
+      ],
+      "source": "Counted from the till, cups per day. The rain and the heating are in the notebook."
+    },
+    {
+      "ask": "Who breaks all the cups?",
+      "big": "31",
+      "say": "cups broken. Thirty by us. One by a dog.",
+      "picture": {
+        "object": "broken cup"
+      },
+      "rows": [
+        {
+          "what": "Broken by people who work here",
+          "value": "30",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "30 were us"
+          }
+        },
+        {
+          "what": "Broken by a dog, 3 June, tail",
+          "value": "1",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "One was a dog, 3 June, tail",
+            "reads": "One"
+          }
+        },
+        {
+          "what": "Broken in all",
+          "value": "31",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "Tally on the wall: 31 since January"
+          }
+        },
+        {
+          "what": "Worst week, early December",
+          "value": "5",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "Worst week: the first week of December, 5 cups"
+          }
+        }
+      ],
+      "source": "From the tally on the wall.",
+      "owner_said": "Yes, everyone knows"
+    },
+    {
+      "ask": "How long was the longest silence?",
+      "big": "47 min",
+      "say": "without a single customer. Tuesday 14 July, twenty past two. We cleaned the grinder twice.",
+      "picture": {
+        "chart": "day",
+        "file": "data/receipts-2026-07-14.csv",
+        "time": "time",
+        "value": "cups",
+        "from": "07:00",
+        "to": "19:00",
+        "mark": [
+          "14:21",
+          "15:08"
+        ]
+      },
+      "rows": [
+        {
+          "what": "Last receipt before it, 14 July",
+          "value": "14:21",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "cell": "longest_gap_from",
+            "where": {
+              "date": "2026-07-14"
+            }
+          }
+        },
+        {
+          "what": "Next receipt",
+          "value": "15:08",
+          "proof": {
+            "file": "data/receipts-2026-07-14.csv",
+            "min": "time",
+            "where": {
+              "time": ">14:21"
+            }
+          }
+        },
+        {
+          "what": "Silence",
+          "value": "47 min",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "cell": "longest_gap_min",
+            "where": {
+              "date": "2026-07-14"
+            }
+          }
+        },
+        {
+          "what": "Longest gap on a usual day",
+          "value": "16 min",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "median": "longest_gap_min"
+          }
+        }
+      ],
+      "source": "Counted from the till, receipt by receipt.",
+      "owner_said": "Yes, it is a quiet joke about a quiet day"
+    },
+    {
+      "ask": "What do people leave behind?",
+      "big": "23",
+      "say": "umbrellas. Nine came back for theirs. The rest went home with whoever got caught in the rain.",
+      "picture": {
+        "object": "umbrella"
+      },
+      "rows": [
+        {
+          "what": "Umbrellas left under the tables",
+          "value": "23",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "Umbrellas: 23"
+          }
+        },
+        {
+          "what": "Collected by their owners",
+          "value": "9",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "Nine came back for theirs",
+            "reads": "Nine"
+          }
+        },
+        {
+          "what": "Lent to the next person in the rain",
+          "value": "14",
+          "proof": {
+            "calc": "23 - 9"
+          }
+        },
+        {
+          "what": "Ukuleles, still here",
+          "value": "1",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "one ukulele",
+            "reads": "one"
+          }
+        }
+      ],
+      "source": "From the lost property page of the notebook."
+    },
+    {
+      "ask": "Why were we closed on a Saturday?",
+      "big": "2 regulars",
+      "say": "met in our queue in February. On 12 September we shut at noon and went to the wedding.",
+      "picture": {
+        "object": "rings"
+      },
+      "last": true,
+      "rows": [
+        {
+          "what": "Met in the queue",
+          "value": "February",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "They met in our queue in February"
+          }
+        },
+        {
+          "what": "Regulars, now married",
+          "value": "2",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "the wedding of two regulars",
+            "reads": "two"
+          }
+        },
+        {
+          "what": "Shut at noon",
+          "value": "12 September",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "12 September, Saturday. Closed at noon"
+          }
+        },
+        {
+          "what": "Cups sold before noon",
+          "value": "109",
+          "proof": {
+            "file": "data/till-days-2026.csv",
+            "cell": "cups",
+            "where": {
+              "date": "2026-09-12"
+            }
+          }
+        }
+      ],
+      "source": "From the notebook and the till. They said yes to this card, too.",
+      "owner_said": "Yes, and I asked the two of them"
+    }
+  ],
+  "files": [
+    "data/till-days-2026.csv",
+    "data/receipts-2026-07-14.csv",
+    "data/notes-2026.md"
+  ]
+}

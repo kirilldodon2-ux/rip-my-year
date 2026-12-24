@@ -1,0 +1,13 @@
+// Frame times on a phone-sized screen with a slowed processor. PW=<playwright> node tests/smooth.cjs <pack.html> [slowdown]
+const { chromium } = require(process.env.PW); const path = require('path');
+(async () => {
+  const b = await chromium.launch({ channel: 'chrome' }), c = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, hasTouch: true, isMobile: true }), p = await c.newPage(), cdp = await c.newCDPSession(p), slow = +(process.argv[3] || 4);
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: slow }); let layers = []; cdp.on('LayerTree.layerTreeDidChange', e => { if (e.layers) layers = e.layers; });
+  const t0 = Date.now(); await p.goto('file://' + encodeURI(path.resolve(process.argv[2]))); console.log(`processor ${slow}x slower. loaded in ${Date.now() - t0} ms`); await cdp.send('DOM.enable'); await cdp.send('LayerTree.enable'); await p.waitForTimeout(1500);
+  await p.evaluate(() => { window.__w = 0; const raf = window.requestAnimationFrame.bind(window); window.__f = []; let l = performance.now(); (function q(n) { __f.push(n - l); l = n; raf(q); })(l); window.requestAnimationFrame = fn => raf(t => { const a = performance.now(); fn(t); window.__w = Math.max(window.__w, performance.now() - a); }); });
+  await p.evaluate(() => { __f.length = 0; const t = performance.now(); while (performance.now() - t < 120); }); await p.waitForTimeout(300); const seen = Math.max(...await p.evaluate(() => __f.splice(0))); if (seen < 100) throw new Error('the meter missed a 120 ms stall, its numbers mean nothing'); console.log('meter works: a planted 120 ms stall reads', seen.toFixed(0), 'ms');
+  const stat = async name => { const f = (await p.evaluate(() => __f.splice(0))).slice(1).sort((a, b) => a - b); console.log(name.padEnd(22), 'median', f[f.length >> 1].toFixed(0), 'ms, 95%', f[(f.length * .95) | 0].toFixed(0), 'ms, worst', f.at(-1).toFixed(0), 'ms, our longest script', (await p.evaluate(() => { const w = __w; __w = 0; return w; })).toFixed(1), 'ms, layers', layers.length, '=', (layers.reduce((s, l) => s + (l.drawsContent ? l.width * l.height * 9 * 4 : 0), 0) / 1e6).toFixed(0), 'MB'); };
+  const press = q => p.evaluate(s => document.querySelector(s).click(), q);
+  await p.waitForTimeout(1500); await stat('sealed, resting'); for (let i = 0; i < 7; i++) { await press('.front .hit'); await p.waitForTimeout(1500); await stat(`tear ${i + 1}`); if (i === 0) { await p.waitForTimeout(1500); await stat('open, resting'); await press('.front .hit'); await p.waitForTimeout(700); await stat('turn over'); } await press('.next'); await p.waitForTimeout(700); await stat(`next ${i + 1}`); }
+  await b.close();
+})();

@@ -1,0 +1,35 @@
+{
+  "name": "rip-my-year",
+  "description": "Turn anyone's year into a pack of sealed foil cards that tear open one by one, in one offline HTML file.",
+  "owner": {
+    "name": "Kirill Dodon",
+    "url": "https://dodon.one"
+  },
+  "plugins": [
+    {
+      "name": "rip-my-year",
+      "version": "1.0.0",
+      "description": "Turn anyone's year into a pack of sealed foil cards that tear open one by one, in one offline HTML file.",
+      "author": {
+        "name": "Kirill Dodon",
+        "url": "https://dodon.one"
+      },
+      "homepage": "https://github.com/kirilldodon2-ux/rip-my-year",
+      "repository": "https://github.com/kirilldodon2-ux/rip-my-year",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "keywords": [
+        "year-in-review",
+        "recap",
+        "small-business",
+        "freelance",
+        "data-storytelling",
+        "cards",
+        "ascii",
+        "offline",
+        "html"
+      ],
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "title": "The Comma Desk",
+  "year": "2026",
+  "lang": "en",
+  "theme": "mint",
+  "files": [
+    "data/hours-2026.csv",
+    "data/jobs-2026.csv",
+    "data/files-2026.csv",
+    "data/sent-mail-2026.csv",
+    "data/invoices-2026.csv",
+    "data/notes-2026.md"
+  ],
+  "cards": [
+    {
+      "ask": "How long is a five-minute fix?",
+      "big": "220 min",
+      "say": "for the longest one. The usual five-minute fix took 35.",
+      "picture": {
+        "object": "clock"
+      },
+      "rows": [
+        {
+          "what": "Jobs that came as “just five minutes”",
+          "value": "41",
+          "proof": {
+            "file": "data/jobs-2026.csv",
+            "count": "jobs",
+            "where": {
+              "asked_as": "5 min"
+            }
+          }
+        },
+        {
+          "what": "The quickest",
+          "value": "12 min",
+          "proof": {
+            "file": "data/jobs-2026.csv",
+            "min": "took_min",
+            "where": {
+              "asked_as": "5 min"
+            }
+          }
+        },
+        {
+          "what": "The usual one",
+          "value": "35 min",
+          "proof": {
+            "file": "data/jobs-2026.csv",
+            "median": "took_min",
+            "where": {
+              "asked_as": "5 min"
+            }
+          }
+        },
+        {
+          "what": "The longest",
+          "value": "220 min",
+          "proof": {
+            "file": "data/jobs-2026.csv",
+            "max": "took_min",
+            "where": {
+              "asked_as": "5 min"
+            }
+          }
+        }
+      ],
+      "source": "Counted from the job log, asked for against took."
+    },
+    {
+      "ask": "How final is a final version?",
+      "big": "v17",
+      "say": "of the same brochure. They printed v3.",
+      "picture": {
+        "object": "laptop"
+      },
+      "rows": [
+        {
+          "what": "Versions of one brochure",
+          "value": "17",
+          "proof": {
+            "file": "data/files-2026.csv",
+            "count": "files",
+            "where": {
+              "name": "brochure*"
+            }
+          }
+        },
+        {
+          "what": "With “final” in the name",
+          "value": "13",
+          "proof": {
+            "file": "data/files-2026.csv",
+            "count": "files",
+            "where": {
+              "name": "*final*"
+            }
+          }
+        },
+        {
+          "what": "The one that was printed",
+          "value": "v3",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "the client printed v3"
+          }
+        }
+      ],
+      "source": "Counted from the project folder. The printing is in my notes."
+    },
+    {
+      "ask": "What did I say all year?",
+      "big": "“Sure!”",
+      "say": "opened 214 of my mails. “No” opened three.",
+      "picture": {
+        "object": "envelope"
+      },
+      "rows": [
+        {
+          "what": "Mails sent",
+          "value": "1,312",
+          "proof": {
+            "file": "data/sent-mail-2026.csv",
+            "count": "mails"
+          }
+        },
+        {
+          "what": "Began with “Sure!”",
+          "value": "214",
+          "proof": {
+            "file": "data/sent-mail-2026.csv",
+            "count": "mails",
+            "where": {
+              "first_words": "Sure!"
+            }
+          }
+        },
+        {
+          "what": "Began with “No”",
+          "value": "3",
+          "proof": {
+            "file": "data/sent-mail-2026.csv",
+            "count": "mails",
+            "where": {
+              "first_words": "No"
+            }
+          }
+        }
+      ],
+      "source": "Counted from the sent folder, first words only."
+    },
+    {
+      "ask": "How many Sundays did I work?",
+      "big": "31",
+      "say": "If you had asked me, I would have said four. The longest day of the year was a Sunday, too.",
+      "picture": {
+        "chart": "year",
+        "file": "data/hours-2026.csv",
+        "date": "date",
+        "value": "hours",
+        "mark": "2026-06-14"
+      },
+      "rows": [
+        {
+          "what": "Sundays at the desk",
+          "value": "31",
+          "proof": {
+            "file": "data/hours-2026.csv",
+            "count": "days",
+            "where": {
+              "date": "sunday"
+            }
+          }
+        },
+        {
+          "what": "Sundays I would have guessed",
+          "value": "4",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "I would say 4"
+          }
+        },
+        {
+          "what": "The longest day",
+          "value": "14 June",
+          "proof": {
+            "file": "data/hours-2026.csv",
+            "sum": "hours",
+            "by": "date",
+            "pick": "which max"
+          }
+        },
+        {
+          "what": "Hours that day",
+          "value": "14.5",
+          "proof": {
+            "file": "data/hours-2026.csv",
+            "max": "hours"
+          }
+        }
+      ],
+      "source": "Counted from the time log, hours per day."
+    },
+    {
+      "ask": "Did the laptop get a holiday?",
+      "big": "2 days off",
+      "say": "out of nine by the sea. It was opened on the other seven. I swam every morning, though.",
+      "picture": {
+        "object": "suitcase"
+      },
+      "rows": [
+        {
+          "what": "Days by the sea, 3 to 11 August",
+          "value": "9",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "9 days by the sea, 3 to 11 August"
+          }
+        },
+        {
+          "what": "Days the laptop was opened",
+          "value": "7",
+          "proof": {
+            "file": "data/hours-2026.csv",
+            "count": "days",
+            "where": {
+              "date": "2026-08-03..2026-08-11"
+            }
+          }
+        },
+        {
+          "what": "Days it stayed shut",
+          "value": "2",
+          "proof": {
+            "calc": "9 - 7"
+          }
+        },
+        {
+          "what": "Hours worked there",
+          "value": "23",
+          "proof": {
+            "file": "data/hours-2026.csv",
+            "sum": "hours",
+            "where": {
+              "date": "2026-08-03..2026-08-11"
+            }
+          }
+        }
+      ],
+      "source": "From my notes and the time log."
+    },
+    {
+      "ask": "Who took the longest to pay?",
+      "big": "94 days",
+      "say": "to be paid for a two-line text. My last reminder was longer than the job.",
+      "picture": {
+        "object": "coins"
+      },
+      "rows": [
+        {
+          "what": "The slowest",
+          "value": "94 days",
+          "proof": {
+            "file": "data/invoices-2026.csv",
+            "max": "days_to_pay"
+          }
+        },
+        {
+          "what": "The usual wait",
+          "value": "22 days",
+          "proof": {
+            "file": "data/invoices-2026.csv",
+            "median": "days_to_pay"
+          }
+        },
+        {
+          "what": "Reminders sent to the slowest",
+          "value": "5",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "I sent 5 reminders"
+          }
+        },
+        {
+          "what": "Paid the same day",
+          "value": "3",
+          "proof": {
+            "file": "data/invoices-2026.csv",
+            "count": "invoices",
+            "where": {
+              "days_to_pay": "0"
+            }
+          }
+        }
+      ],
+      "source": "Counted from the invoices. No names, they know.",
+      "owner_said": "Yes, as long as there is no name on it"
+    },
+    {
+      "ask": "Who survived the office?",
+      "big": "1 of 4",
+      "say": "plants. The cactus is doing well, but the cactus is plastic.",
+      "picture": {
+        "drawing": "pictures/cactus.svg"
+      },
+      "rows": [
+        {
+          "what": "Plants bought for the desk",
+          "value": "4",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "Bought 4 plants for the desk"
+          }
+        },
+        {
+          "what": "Alive in December",
+          "value": "1",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "In December one is alive",
+            "reads": "one"
+          }
+        },
+        {
+          "what": "Plastic",
+          "value": "the cactus",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "the cactus is plastic"
+          }
+        }
+      ],
+      "source": "Counted on the windowsill."
+    },
+    {
+      "ask": "What changed on 2 November?",
+      "big": "1 key",
+      "say": "A room of my own. The kitchen table is a kitchen table again.",
+      "picture": {
+        "object": "key"
+      },
+      "last": true,
+      "rows": [
+        {
+          "what": "Years at the kitchen table",
+          "value": "6",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "after 6 years at the kitchen table"
+          }
+        },
+        {
+          "what": "First day at the new desk",
+          "value": "2 November",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "2 November: first day at the new desk"
+          }
+        },
+        {
+          "what": "Keys",
+          "value": "1",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "one key",
+            "reads": "one"
+          }
+        },
+        {
+          "what": "The walk to work now",
+          "value": "9 min",
+          "proof": {
+            "file": "data/notes-2026.md",
+            "quote": "The walk there takes 9 minutes"
+          }
+        }
+      ],
+      "source": "From my notes."
+    }
+  ]
+}

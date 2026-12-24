@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:">
+<meta name="theme-color" content="{{table}}">
+<title>{{title}} {{year}}</title>
+<style>:root{--table:{{table}};--ink:{{ink}}}
+{{css}}</style>
+</head>
+<body>
+<main>
+<div class="top"><h1>{{title}}</h1><span>{{year}}</span></div>
+{{cards}}
+</main>
+<script type="application/json" id="pack">{{pack}}</script>
+<script>
+{{objects}}
+{{engine}}
+</script>
+</body>
+</html>
