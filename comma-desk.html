@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:">
+<meta name="theme-color" content="#a8ebcf">
+<title>The Comma Desk 2026</title>
+<meta name="description" content="Eight sealed cards about the year of an invented translator. Tear them open.">
+<link rel="canonical" href="https://kirilldodon2-ux.github.io/unwrap-my-year/comma-desk.html">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjQiIGZpbGw9IiNmZmM0ZTMiLz48cGF0aCBkPSJNMjggMTZsNCA0IDQtNCA0IDQgNC00IDQgNCA0LTQgNCA0IDQtNCA0IDQgNC00djY0bC00LTQtNCA0LTQtNC00IDQtNC00LTQgNC00LTQtNCA0LTQtNC00IDR6IiBmaWxsPSIjOGQ4NjhkIi8+PHBhdGggZD0iTTM0IDI4aDI4djQwSDM0eiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yOCA1MGw5LTUgNyA4IDgtOSA3IDcgOS02djdsLTkgNi03LTctOCA5LTctOC05IDV6IiBmaWxsPSIjMTUwZDEzIi8+PC9zdmc+Cg==">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Unwrap My Year">
+<meta property="og:title" content="Unwrap My Year: a translator, 2026">
+<meta property="og:description" content="Eight sealed cards about the year of an invented translator. Tear them open.">
+<meta property="og:url" content="https://kirilldodon2-ux.github.io/unwrap-my-year/comma-desk.html">
+<meta property="og:image" content="https://kirilldodon2-ux.github.io/unwrap-my-year/link-comma-desk.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<style>:root{--table:#a8ebcf;--ink:#0c1a15}
+/* One table, one light from the upper left, one soft shadow per card. No blend modes, filters, gradients or blurs. */
+*{box-sizing:border-box;margin:0}
+html{background:var(--table);color:var(--ink);-webkit-text-size-adjust:100%}
+body{font:400 17px/1.35 "Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:34rem;padding:2rem 1.5rem}
+h1{font-size:1.1rem;font-weight:500}
+[hidden]{display:none!important}
+
+/* without scripts the file is a plain readable page; everything below needs .on */
+.on body{overflow-x:hidden}
+.on main{position:relative;max-width:none;padding:0;min-height:100vh;min-height:100svh;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.on .top{position:absolute;z-index:1;top:max(20px,env(safe-area-inset-top));left:24px;right:24px;display:flex;justify-content:space-between;font-size:17px;font-weight:500;letter-spacing:-.01em}
+.on .top h1{font-size:inherit}
+.on .words{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* .card moves about the table and never tilts, so its .hit area cannot slip from under the pointer */
+.on .card{position:absolute;left:0;top:0;width:var(--w);height:var(--h);transform-origin:50% 50%;transition:transform .55s cubic-bezier(.2,.75,.2,1),visibility 0s}
+.on .card.gone{visibility:hidden;transition:transform .55s cubic-bezier(.4,0,.7,.4),visibility 0s .55s}
+.on .still .card,.on .card.held{transition:none}
+.on .hit{position:absolute;inset:0;z-index:2;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
+.on .hit:focus{outline:none}
+.on .hit:focus-visible{outline:3px solid var(--ink);outline-offset:14px;border-radius:4px}
+.on .body,.on .sleeve{position:absolute;pointer-events:none}
+.on .body{inset:0;border-radius:calc(var(--w)*.036);overflow:hidden;transition:transform .16s ease-out;box-shadow:calc(var(--w)*.02) calc(var(--w)*.05) calc(var(--w)*.085) calc(var(--w)*-.02) rgba(6,58,40,.42)}
+.on .body canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.on .body .live{height:61.4286%}
+.on .sleeve{left:-2%;top:-5.143%;width:104%;height:110.286%;transition:transform .16s ease-out}
+.on .sleeve canvas{position:absolute;inset:0;width:100%;height:100%}
+/* the pile rests on one shadow: only the front card and cards lying alone have it */
+.on .card:not(.lit) .body{box-shadow:none}
+.on .sealed .body{inset:-3% 0;border-radius:2px;background:#b1bab6}
+.on .sealed .body canvas{display:none}
+.on .glint{opacity:0}
+.on .front .glint{animation:glint 5.5s ease-in-out infinite}
+.on .front.near .glint{animation:none;opacity:var(--glint,0);transition:opacity .2s}
+@keyframes glint{0%,35%,100%{opacity:0}65%{opacity:1}}
+
+.on .burst{position:fixed;inset:0;width:100%;height:100%;z-index:50;pointer-events:none}
+.on .bar{position:absolute;z-index:40;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:clamp(2px,1.5vw,8px);opacity:0;transition:opacity .3s}
+.on .ready .bar{opacity:1}
+.on main:not(.ready) .bar{pointer-events:none}
+.on .bar button{min-width:min(84px,21vw);min-height:46px;padding:0 min(14px,2vw);white-space:nowrap;border:0;border-radius:3px;background:none;color:inherit;font-family:inherit;font-size:17px;font-weight:500;line-height:1;letter-spacing:-.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.on .bar button:disabled{visibility:hidden}
+.on .bar button:focus-visible{outline:3px solid var(--ink)}
+.on .bar .next{background:var(--ink);color:var(--table)}
+@media(hover:hover){.on .bar button:not(.next):hover{text-decoration:underline;text-underline-offset:5px}}
+@media(prefers-reduced-motion:reduce){.on .card,.on .card.gone,.on .body,.on .sleeve{transition:none}.on .front .glint{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><h1>The Comma Desk</h1><a href="https://github.com/kirilldodon2-ux/unwrap-my-year" style="color:inherit;text-underline-offset:5px">Get yours</a><span>2026</span></div>
+<article class="card"><div class="words"><h2>How long is a five-minute fix?</h2><p>220 min</p><p>for the longest one. The usual five-minute fix took 35.</p><dl><dt>Jobs that came as “just five minutes”</dt><dd>41</dd><dt>The quickest</dt><dd>12 min</dd><dt>The usual one</dt><dd>35 min</dd><dt>The longest</dt><dd>220 min</dd></dl><p>Counted from the job log, asked for against took.</p></div></article>
+<article class="card"><div class="words"><h2>How final is a final version?</h2><p>v17</p><p>of the same brochure. They printed v3.</p><dl><dt>Versions of one brochure</dt><dd>17</dd><dt>With “final” in the name</dt><dd>13</dd><dt>The one that was printed</dt><dd>v3</dd></dl><p>Counted from the project folder. The printing is in my notes.</p></div></article>
+<article class="card"><div class="words"><h2>What did I say all year?</h2><p>“Sure!”</p><p>opened 214 of my mails. “No” opened three.</p><dl><dt>Mails sent</dt><dd>1,312</dd><dt>Began with “Sure!”</dt><dd>214</dd><dt>Began with “No”</dt><dd>3</dd></dl><p>Counted from the sent folder, first words only.</p></div></article>
+<article class="card"><div class="words"><h2>How many Sundays did I work?</h2><p>31</p><p>If you had asked me, I would have said four. The longest day of the year was a Sunday, too.</p><dl><dt>Sundays at the desk</dt><dd>31</dd><dt>Sundays I would have guessed</dt><dd>4</dd><dt>The longest day</dt><dd>14 June</dd><dt>Hours that day</dt><dd>14.5</dd></dl><p>Counted from the time log, hours per day.</p></div></article>
+<article class="card"><div class="words"><h2>Did the laptop get a holiday?</h2><p>2 days off</p><p>out of nine by the sea. It was opened on the other seven. I swam every morning, though.</p><dl><dt>Days by the sea, 3 to 11 August</dt><dd>9</dd><dt>Days the laptop was opened</dt><dd>7</dd><dt>Days it stayed shut</dt><dd>2</dd><dt>Hours worked there</dt><dd>23</dd></dl><p>From my notes and the time log.</p></div></article>
+<article class="card"><div class="words"><h2>Who took the longest to pay?</h2><p>94 days</p><p>to be paid for a two-line text. My last reminder was longer than the job.</p><dl><dt>The slowest</dt><dd>94 days</dd><dt>The usual wait</dt><dd>22 days</dd><dt>Reminders sent to the slowest</dt><dd>5</dd><dt>Paid the same day</dt><dd>3</dd></dl><p>Counted from the invoices. No names, they know.</p></div></article>
+<article class="card"><div class="words"><h2>Who survived the office?</h2><p>1 of 4</p><p>plants. The cactus is doing well, but the cactus is plastic.</p><dl><dt>Plants bought for the desk</dt><dd>4</dd><dt>Alive in December</dt><dd>1</dd><dt>Plastic</dt><dd>the cactus</dd></dl><p>Counted on the windowsill.</p></div></article>
+<article class="card"><div class="words"><h2>What changed on 2 November?</h2><p>1 key</p><p>A room of my own. The kitchen table is a kitchen table again.</p><dl><dt>Years at the kitchen table</dt><dd>6</dd><dt>First day at the new desk</dt><dd>2 November</dd><dt>Keys</dt><dd>1</dd><dt>The walk to work now</dt><dd>9 min</dd></dl><p>From my notes.</p></div></article>
+</main>
+<script type="application/json" id="pack">{"title":"The Comma Desk","year":"2026","colors":{"table":"#a8ebcf","ink":"#0c1a15","paper":"#ffffff","hot":"#00805a","shade":"rgba(6,58,40,.42)","foil":"#b1bab6"},"words":{"open":"Open","back":"Back","next":"Next","save":"Save","all":"All cards","one":"One by one","of":"{n} of {all}","months":"JFMAMJJASOND"},"cards":[{"ask":"How long is a five-minute fix?","big":"220 min","say":"for the longest one. The usual five-minute fix took 35.","source":"Counted from the job log, asked for against took.","picture":{"object":"clock"},"rows":[["Jobs that came as “just five minutes”","41"],["The quickest","12 min"],["The usual one","35 min"],["The longest","220 min"]]},{"ask":"How final is a final version?","big":"v17","say":"of the same brochure. They printed v3.","source":"Counted from the project folder. The printing is in my notes.","picture":{"object":"laptop"},"rows":[["Versions of one brochure","17"],["With “final” in the name","13"],["The one that was printed","v3"]]},{"ask":"What did I say all year?","big":"“Sure!”","say":"opened 214 of my mails. “No” opened three.","source":"Counted from the sent folder, first words only.","picture":{"object":"envelope"},"rows":[["Mails sent","1,312"],["Began with “Sure!”","214"],["Began with “No”","3"]]},{"ask":"How many Sundays did I work?","big":"31","say":"If you had asked me, I would have said four. The longest day of the year was a Sunday, too.","source":"Counted from the time log, hours per day.","picture":{"chart":"year","levels":"    44236 133333  331422043 350  6343  3443  11332 113454 0 43231  43324 1343251 54224 143545 04324 0 352340224433  43432 133163  345442 3434221 333411446350 13144 945552  43 53 142234  334430134434  544431132434 1 0211 0105320023444 144433 123323 1 13331 3424211423 410344330 4244411324330033531115424401553442054454  4435511535441033523  33442  3455300           ","mark":164},"rows":[["Sundays at the desk","31"],["Sundays I would have guessed","4"],["The longest day","14 June"],["Hours that day","14.5"]]},{"ask":"Did the laptop get a holiday?","big":"2 days off","say":"out of nine by the sea. It was opened on the other seven. I swam every morning, though.","source":"From my notes and the time log.","picture":{"object":"suitcase"},"rows":[["Days by the sea, 3 to 11 August","9"],["Days the laptop was opened","7"],["Days it stayed shut","2"],["Hours worked there","23"]]},{"ask":"Who took the longest to pay?","big":"94 days","say":"to be paid for a two-line text. My last reminder was longer than the job.","source":"Counted from the invoices. No names, they know.","picture":{"object":"coins"},"rows":[["The slowest","94 days"],["The usual wait","22 days"],["Reminders sent to the slowest","5"],["Paid the same day","3"]]},{"ask":"Who survived the office?","big":"1 of 4","say":"plants. The cactus is doing well, but the cactus is plastic.","source":"Counted on the windowsill.","picture":{"cells":" 1631m7 112m10 110m12 109m13 107m14 107m15 106m15 106m15 106m6d3m6 106m6d3m6 106m6d3m6 106m6d3m6 106m6d3m6 12m8 86m6d3m6 11m10 85m6d3m6 10m12 84m6d3m6 9m14 83m6d3m6 9m14 83m6d3m6 9m15 82m6d3m6 8m16 82m6d3m6 8m16 82m6d3m6 8m16 82m6d3m6 8m16 60m7 15m6d3m6 8m16 59m10 13m6d3m6 8m16 58m12 12m6d3m6 8m16 57m14 11m6d3m6 8m16 57m14 11m6d3m6 8m16 57m14 11m6d3m6 8m16 56m16 10m6d3m6 8m16 56m16 10m6d3m6 8m16 56m16 10m6d3m30 56m16 10m6d3m30 56m16 10m6d3m30 56m16 10m6d3m30 56m16 10m6d3m29 57m16 10m6d3m29 57m16 10m6d3m29 57m16 10m6d3m28 58m16 10m6d3m28 58m16 10m6d3m27 59m32d3m27 59m32d3m26 60m32d3m25 61m32d3m23 64m31d3m21 66m31d3m6 81m31d3m6 81m31d3m6 82m30d3m6 82m30d3m6 83m29d3m6 84m28d3m6 85m27d3m6 87m25d3m6 89m23d3m6 93m19d3m6 106m6d3m6 106m6d3m6 106m6d3m6 106m6d3m6 106m6d3m6 106m6d3m6 106m7dm7 90p47 74p47 74p47 74p47 74p47 74p47 74p47 74p47 74p47 74p47 74d46 75d47 78p38 84p37 84p37 84p37 84p37 84p36 85p36 86p35 86p35 86p35 86p34 87p34 88p33 88p33 88p33 88p33 88p32 90p31 90p31 90p31 1617","soft":true},"rows":[["Plants bought for the desk","4"],["Alive in December","1"],["Plastic","the cactus"]]},{"ask":"What changed on 2 November?","big":"1 key","say":"A room of my own. The kitchen table is a kitchen table again.","source":"From my notes.","picture":{"object":"key"},"last":true,"rows":[["Years at the kitchen table","6"],["First day at the new desk","2 November"],["Keys","1"],["The walk to work now","9 min"]]}]}</script>
+<script>
+/* Pictures. An object is a cloud of points with normals, made from a few solids; the engine turns and prints it as text.
+   A chart is a grid of marks taken from the owner's file. Units: about 1 = half the picture's height. */
+const Shapes = (() => {
+  'use strict';
+  const TAU = Math.PI * 2, STEP = .031;
+  const list = () => { const p = []; p.add = (x, y, z, nx, ny, nz, tone = 1, open = 0) => p.push([x, y, z, nx, ny, nz, tone, open]); return p; };
+
+  /* a profile [[radius, height], ...] turned around the upright axis */
+  function lathe(p, prof, { tone = 1, open = 0, at = [0, 0, 0], from = 0, to = TAU, wave = null } = {}) {
+    for (let i = 0; i < prof.length - 1; i++) {
+      const [r0, y0] = prof[i], [r1, y1] = prof[i + 1], len = Math.hypot(r1 - r0, y1 - y0), n = Math.max(1, Math.ceil(len / STEP));
+      const nr = (y1 - y0) / (len || 1), ny = (r0 - r1) / (len || 1); // a profile drawn upwards faces outwards
+      for (let k = 0; k < n; k++) {
+        const t = (k + .5) / n, r = r0 + (r1 - r0) * t, y = y0 + (y1 - y0) * t, m = Math.max(1, Math.ceil((to - from) * r / STEP));
+        for (let j = 0; j < m; j++) {
+          const a = from + (to - from) * (j + .5) / m, q = wave ? wave(a, r, y) : null, rr = r * (q ? q[0] : 1);
+          p.add(at[0] + Math.cos(a) * rr, at[1] + y + (q ? q[1] : 0), at[2] + Math.sin(a) * rr, Math.cos(a + (q ? q[2] : 0)) * nr, ny, Math.sin(a + (q ? q[2] : 0)) * nr, tone * (q && q[3] != null ? q[3] : 1), open);
+        }
+      }
+    }
+  }
+  /* a round tube along a path given as t in 0..1 */
+  function tube(p, path, radius, { tone = 1 } = {}) {
+    const N = 400, pts = Array.from({ length: N + 1 }, (_, i) => path(i / N)); let run = STEP;
+    for (let i = 0; i < N; i++) {
+      const a = pts[i], b = pts[i + 1], d = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], L = Math.hypot(...d) || 1e-9; run += L;
+      if (run < STEP) continue; run = 0;
+      const t = d.map(v => v / L), up = Math.abs(t[1]) > .9 ? [1, 0, 0] : [0, 1, 0];
+      let u = [t[1] * up[2] - t[2] * up[1], t[2] * up[0] - t[0] * up[2], t[0] * up[1] - t[1] * up[0]]; const l = Math.hypot(...u); u = u.map(v => v / l);
+      const w = [t[1] * u[2] - t[2] * u[1], t[2] * u[0] - t[0] * u[2], t[0] * u[1] - t[1] * u[0]];
+      const R = typeof radius === 'function' ? radius(i / N) : radius, m = Math.max(5, Math.ceil(TAU * R / STEP));
+      for (let j = 0; j < m; j++) { const c = Math.cos(j / m * TAU), s = Math.sin(j / m * TAU), n = [u[0] * c + w[0] * s, u[1] * c + w[1] * s, u[2] * c + w[2] * s]; p.add(a[0] + n[0] * R, a[1] + n[1] * R, a[2] + n[2] * R, ...n, tone); }
+    }
+  }
+  const ball = (p, at, R, o) => lathe(p, Array.from({ length: 13 }, (_, i) => [Math.sin(i / 12 * Math.PI) * R, Math.cos(i / 12 * Math.PI) * R]), { ...o, at });
+  /* a flat wall of a cut: from the axis outwards at one angle */
+  function wall(p, a, r, y0, y1, side, tone) {
+    for (let y = y0 + STEP / 2; y < y1; y += STEP) for (let q = STEP / 2; q < r; q += STEP) p.add(Math.cos(a) * q, y, Math.sin(a) * q, -Math.sin(a) * side, 0, Math.cos(a) * side, tone(y));
+  }
+  /* a flat face from a corner along two edges; tone may depend on the place, 0..1 both ways */
+  function face(p, o, u, v, tone = 1, open = 0) {
+    const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], l = Math.hypot(...n) || 1, a = Math.ceil(Math.hypot(...u) / STEP), b = Math.ceil(Math.hypot(...v) / STEP);
+    for (let i = 0; i < a; i++) for (let j = 0; j < b; j++) { const s = (i + .5) / a, t = (j + .5) / b, q = typeof tone === 'function' ? tone(s, t) : tone; if (q !== null) p.add(o[0] + u[0] * s + v[0] * t, o[1] + u[1] * s + v[1] * t, o[2] + u[2] * s + v[2] * t, n[0] / l, n[1] / l, n[2] / l, q, open); }
+  }
+  /* a box; tones are given per side, tilt leans it back around its lower back edge */
+  function box(p, [x, y, z], [w, h, d], { tone = 1, tilt = 0, ...side } = {}) {
+    const a = x - w / 2, b = y - h / 2, c = z - d / 2, from = p.length, of = k => side[k] ?? tone;
+    face(p, [a, b, c + d], [w, 0, 0], [0, h, 0], of('front')); face(p, [a + w, b, c], [-w, 0, 0], [0, h, 0], of('back'));
+    face(p, [a, b + h, c + d], [w, 0, 0], [0, 0, -d], of('top')); face(p, [a, b, c], [w, 0, 0], [0, 0, d], of('bottom'));
+    face(p, [a + w, b, c + d], [0, 0, -d], [0, h, 0], of('right')); face(p, [a, b, c], [0, 0, d], [0, h, 0], of('left'));
+    if (tilt) { const cs = Math.cos(tilt), sn = Math.sin(tilt); for (let i = from; i < p.length; i++) { const q = p[i], Y = q[1] - b, Z = q[2] - c; q[1] = b + Y * cs + Z * sn; q[2] = c + Z * cs - Y * sn; const ny = q[4]; q[4] = ny * cs + q[5] * sn; q[5] = q[5] * cs - ny * sn; } }
+  }
+  /* any flat outline given thickness: `inside(x, y)`; `puff` swells it like a cushion */
+  function plate(p, inside, depth, { tone = 1, puff = 0, z = 0, fine = puff } = {}) {
+    const G = STEP * (fine ? .62 : 1), N = Math.ceil(1.15 / G), S = 2 * N + 1, far = new Float32Array(S * S).fill(0), at = (i, j) => (i < 0 || j < 0 || i >= S || j >= S ? 0 : far[j * S + i]), k = i => (i - N) * G;
+    for (let j = 0; j < S; j++) for (let i = 0; i < S; i++) if (inside(k(i), k(j))) far[j * S + i] = 1;
+    const E = []; for (let j = 0; j < S; j++) for (let i = 0; i < S; i++) if (at(i, j) && (!at(i - 1, j) || !at(i + 1, j) || !at(i, j - 1) || !at(i, j + 1))) E.push([i, j]);
+    if (puff) for (let j = 0; j < S; j++) for (let i = 0; i < S; i++) if (far[j * S + i]) { let m = 99; for (const e of E) m = Math.min(m, Math.hypot(i - e[0], j - e[1])); far[j * S + i] = 1e-3 + m * G; }
+    const up = (i, j) => (puff ? depth * Math.sqrt(1 - (1 - Math.min(1, at(i, j) / puff)) ** 2) : depth);
+    for (let j = 0; j < S; j++) for (let i = 0; i < S; i++) {
+      if (!at(i, j)) continue; const x = k(i), y = k(j), h = up(i, j), g = typeof tone === 'function' ? tone(x, y) : tone;
+      let gx = 0, gy = 0; if (puff) { gx = (up(i - 1, j) - up(i + 1, j)) / G / 2; gy = (up(i, j - 1) - up(i, j + 1)) / G / 2; } const l = Math.hypot(gx, gy, 1);
+      p.add(x, y, z + h, gx / l, gy / l, 1 / l, g); p.add(x, y, z - h, gx / l, gy / l, -1 / l, g);
+    }
+    for (const [i, j] of E) { let nx = 0, ny = 0; for (let a = -3; a <= 3; a++) for (let b = -3; b <= 3; b++) if (!at(i + a, j + b)) { nx += a; ny += b; } const l = Math.hypot(nx, ny) || 1, d = puff ? 0 : depth; for (let h = -d; h <= d; h += G) p.add(k(i), k(j), z + h, nx / l, ny / l, 0, typeof tone === 'function' ? .8 : tone); }
+  }
+  /* breaks any object into pieces that drift apart and settle back */
+  function shatter(p, n, seed = 5) {
+    let s = seed; const r = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+    const seeds = Array.from({ length: n }, () => p[(r() * p.length) | 0].slice(0, 3));
+    for (const q of p) { let best = 9, k = 0; seeds.forEach((c, i) => { const d = Math.hypot(q[0] - c[0], q[1] - c[1], q[2] - c[2]); if (d < best) { best = d; k = i; } }); q[8] = k; }
+    p.drift = seeds.map(c => { const l = Math.hypot(c[0], c[1] + .1, c[2]) || 1; return [c[0] / l, (c[1] + .1) / l + .15, c[2] / l]; });
+    return p;
+  }
+
+  const cup = (full = true) => {
+    const p = list();
+    lathe(p, [[.36, -.5], [.5, -.42], [.62, -.1], [.68, .38], [.7, .42]]);
+    lathe(p, [[.66, .42], [.63, .2]], { open: 1, tone: .8 });
+    if (full) lathe(p, [[.63, .24], [0, .24]], { tone: .3 }); else lathe(p, [[.3, -.44], [0, -.44]], { open: 1, tone: .8 });
+    tube(p, t => { const a = -1.25 + t * 2.6; return [.62 + Math.cos(a) * .3, .02 + Math.sin(a) * .27, 0]; }, .06);
+    return p;
+  };
+
+  const OBJECTS = {
+    cup: { make: () => cup(), pitch: .4, turn: -.25, sway: .45, size: 1.04, y: -.16, x: -.12, steam: true },
+    'broken cup': { make: () => shatter(cup(false), 7, 12), pitch: .4, turn: -.25, sway: .4, size: 1, y: .02, x: -.12 },
+    cake: {
+      make: () => { // one slice, cut side to the viewer: sponge, cream, sponge, cream, and a cherry
+        const p = list(), a = .4, R = 1.62, cream = y => (Math.abs(y - .03) < .06 || y > .35) ? 9 : .42; // 9 = pale from any side
+        lathe(p, [[R, -.36], [R, .45]], { from: -a, to: a }); lathe(p, [[R, .45], [0, .45]], { from: -a, to: a, tone: 1.05 });
+        wall(p, a, R, -.36, .45, 1, cream); wall(p, -a, R, -.36, .45, -1, cream);
+        ball(p, [1.2, .6, 0], .19, { tone: .62 });
+        for (const q of p) q[0] -= .92;
+        return p;
+      }, pitch: .5, turn: .72, sway: .3, size: 1.02, y: 0,
+    },
+    umbrella: {
+      make: () => {
+        const p = list(), ribs = 8, prof = Array.from({ length: 15 }, (_, i) => { const a = i / 14 * 1.32; return [Math.sin(a) * 1.02, Math.cos(a) * .82 - .28]; });
+        lathe(p, prof.slice().reverse(), { open: 1, wave: (a, r) => { const f = Math.abs(((a / TAU * ribs) % 1) - .5) * 2, k = r * r; return [1 - .07 * k * (1 - f), .1 * k * (1 - f), (((a / TAU * ribs) % 1) - .5) * -.5 * r, f > .93 ? .35 : ((a / TAU * ribs) | 0) % 2 ? .72 : 1.08]; } });
+        tube(p, t => t < .75 ? [0, .66 - t / .75 * 1.5, 0] : [.14 - Math.cos((t - .75) * 4 * Math.PI) * .14, -.84 - Math.sin((t - .75) * 4 * Math.PI) * .16, 0], .034);
+        return p;
+      }, pitch: -.32, roll: .42, turn: .2, sway: .6, size: 1, y: .06,
+    },
+    rings: { // sways only: edge-on, a ring and a ring make a cross
+      make: () => {
+        const p = list(), R = .56;
+        tube(p, t => [Math.cos(t * TAU) * R - .34, Math.sin(t * TAU) * R, 0], .085);
+        tube(p, t => [Math.cos(t * TAU) * R + .34, Math.sin(t * TAU) * R * .5, Math.sin(t * TAU) * R * .86], .085, { tone: .85 });
+        return p;
+      }, pitch: .25, turn: .3, sway: .42, size: 1.05, y: .02,
+    },
+    bicycle: {
+      make: () => {
+        const p = list(), wheel = (x, y) => { tube(p, t => [x + Math.cos(t * TAU) * .46, y + Math.sin(t * TAU) * .46, 0], .045); ball(p, [x, y, 0], .07); };
+        const bar = (a, b, r = .04) => tube(p, t => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t], r), back = [-.62, -.4, 0], front = [.68, -.4, 0], feet = [-.06, -.42, 0], seat = [-.26, .26, 0], head = [.46, .3, 0];
+        wheel(-.62, -.4); wheel(.68, -.4); bar(back, feet); bar(feet, seat); bar(seat, head); bar(head, feet); bar(back, [-.24, .2, 0]); bar([.42, .46, 0], front); bar(seat, [-.3, .42, 0]);
+        box(p, [-.31, .46, 0], [.34, .07, .16]); bar([.42, .5, -.26], [.42, .5, .26]); bar([.42, .5, .26], [.26, .46, .3]); bar([.42, .5, -.26], [.26, .46, -.3]); lathe(p, [[.12, 0], [0, 0]], { at: [-.06, -.42, .05], tone: .4 }); bar([-.06, -.42, .08], [.08, -.62, .08], .025); return p;
+      }, pitch: .12, turn: -.3, sway: .35, size: .88, y: .14, x: -.03,
+    },
+    cat: {
+      make: () => { // sits and looks at you
+        const p = list(), ear = s => { for (let i = 0; i < 26; i++) for (let j = 0; j <= i; j++) { const t = i / 26, u = (i ? j / i - .5 : 0) * t; p.add(s * (.22 + u * .3) + s * (1 - t) * .06, .92 - t * .34, .12 + Math.abs(u) * -.1, s * .3, .2, .92, Math.abs(u) < t * .24 && t > .4 ? .3 : 1); p.add(s * (.22 + u * .3) + s * (1 - t) * .06, .92 - t * .34, .06, s * .3, .2, -.92, 1); } };
+        lathe(p, [[0, -.94], [.48, -.92], [.54, -.74], [.46, -.36], [.32, .02], [.24, .2]]); lathe(p, Array.from({ length: 17 }, (_, i) => { const a = Math.PI - i / 16 * Math.PI; return [Math.sin(a) * .39, .42 + Math.cos(a) * .32]; }), {}); ear(1); ear(-1);
+        for (const s of [1, -1]) { ball(p, [s * .16, .48, .345], .085, { tone: .02 }); ball(p, [s * .17, -.86, .5], .13); } ball(p, [0, .33, .385], .05, { tone: .02 });
+        tube(p, t => [.44 + Math.sin(t * 2.6) * .34, -.84 + t * .74, -.1 + Math.cos(t * 3) * .1], t => .085 * (1 - t * .35)); return p;
+      }, pitch: .08, turn: -.15, sway: .5, size: 1, y: 0,
+    },
+    heart: { make: () => { const p = list(); plate(p, (x, y) => { x /= .78; y = (y + .06) / .78; return (x * x + y * y - 1) ** 3 - x * x * y ** 3 < 0; }, .36, { puff: .5 }); return p; }, pitch: .1, turn: 0, sway: .7, size: 1, y: 0 },
+    star: { make: () => { const p = list(); plate(p, (x, y) => { const a = (Math.atan2(x, y) / TAU * 5 + 10) % 1, q = Math.abs(a - .5) * 2, R = .98; return Math.hypot(x, y + .06) < R * .5 / (.5 + (1 - q) * .62 + .0); }, .26, { puff: .4 }); return p; }, pitch: .1, turn: 0, roll: .1, sway: .7, size: 1, y: 0 },
+    moon: { make: () => { const p = list(); plate(p, (x, y) => Math.hypot(x, y) < .92 && Math.hypot(x - .42, y - .16) > .74, .3, { puff: .3 }); return p; }, pitch: .1, turn: 0, sway: .6, size: 1, y: 0, x: .1 },
+    house: {
+      make: () => {
+        const p = list(), w = .62, d = .5, e = .1, win = (s, t, x, y, W = .2, H = .26) => Math.abs(s - x) < W / 2 && Math.abs(t - y) < H / 2;
+        box(p, [0, -.36, 0], [w * 2, .84, d * 2], { front: (s, t) => (win(s, t, .3, .28, .24, .58) ? .1 : win(s, t, .7, .52, .32, .42) ? (Math.abs(s - .7) < .035 || Math.abs(t - .52) < .05 ? 9 : .12) : 9), right: (s, t) => (win(s, t, .3, .55) || win(s, t, .7, .55) ? .2 : .95), left: (s, t) => (win(s, t, .5, .55) ? .2 : .95) });
+        for (const s of [1, -1]) face(p, [0, .62, s * (d + e)], [s * (w + e), -.62, 0], [0, 0, -s * (d + e) * 2], (a, b) => ((a * 5) % 1 < .3 ? .12 : .4));
+        for (const s of [1, -1]) face(p, [-w * s, .06, d * s], [w * 2 * s, 0, 0], [0, .56, 0], (a, b) => (Math.abs(a - .5) * 2 < 1 - b ? 9 : null));
+        box(p, [.36, .56, -.12], [.16, .44, .16], { tone: .8 }); return p;
+      }, pitch: .3, turn: -.55, sway: .45, size: 1, y: -.02,
+    },
+    key: { make: () => { const p = list(); tube(p, t => [Math.cos(t * TAU) * .3 - .62, Math.sin(t * TAU) * .3, 0], .085); tube(p, t => [-.3 + t * 1.3, 0, 0], .075); box(p, [.86, -.2, 0], [.12, .3, .1]); box(p, [.62, -.16, 0], [.1, .22, .1]); return p; }, pitch: .2, turn: 0, roll: .5, sway: .6, size: 1.05, y: 0 },
+    envelope: {
+      make: () => {
+        const p = list(), front = (s, t) => { const m = Math.min(s, 1 - s), flap = 1 - m * 1.16, fold = m * .9; return Math.abs(t - flap) < .045 ? .08 : t < flap && Math.abs(t - fold) < .03 && t < .4 ? .3 : t > flap ? .8 : 9; };
+        box(p, [0, 0, 0], [1.7, 1.12, .07], { front, back: 1, tone: .5 }); return p;
+      }, pitch: .2, turn: -.25, roll: -.1, sway: .5, size: 1.02, y: 0,
+    },
+    clock: {
+      make: () => {
+        const p = list(), hand = (x, y, a, l) => { const X = x * Math.sin(a) + y * Math.cos(a), Y = x * Math.cos(a) - y * Math.sin(a); return X > -.06 && X < l && Math.abs(Y) < .035; };
+        plate(p, (x, y) => Math.hypot(x, y) < .74, .2, { tone: (x, y) => { const r = Math.hypot(x, y), a = (Math.atan2(x, y) / TAU * 12 + 12.5) % 1; return r > .64 ? .7 : hand(x, y, -.96, .34) || hand(x, y, 1.05, .5) ? .06 : r > .5 && r < .59 && Math.abs(a - .5) < .13 ? .1 : 9; } });
+        for (const s of [1, -1]) { ball(p, [s * .46, .74, 0], .23); tube(p, t => [s * (.46 + t * .16), -.6 - t * .28, 0], .055); } tube(p, t => [Math.cos(Math.PI * t) * .3, .82 + Math.sin(Math.PI * t) * .16, 0], .035); return p;
+      }, pitch: .12, turn: -.3, sway: .5, size: .92, y: -.04,
+    },
+    laptop: {
+      make: () => {
+        const p = list(), rows = [.82, .5, .66, 0, .74, .38, .58, .3];
+        box(p, [0, -.52, .12], [1.62, .07, 1.04], { top: (s, t) => (s > .06 && s < .94 && t > .42 && t < .92 ? ((s * 13) % 1 < .22 || (t * 11) % 1 < .3 ? 1 : .22) : Math.abs(s - .5) < .16 && t > .08 && t < .34 ? .55 : 1) });
+        box(p, [0, .02, -.4], [1.62, 1.04, .05], { tilt: .3, front: (s, t) => { if (s < .05 || s > .95 || t < .07 || t > .94) return .9; const k = (.9 - t) / .1, i = Math.floor(k), a = (s - .12) / .78; return i >= 0 && k % 1 < .55 && a > 0 && a < rows[i] ? 9 : .14; } }); return p;
+      }, pitch: .32, turn: -.4, sway: .4, size: .98, y: .06,
+    },
+    book: { make: () => { const p = list(), page = (s, t) => ((t * 1 + s * 9) % 1 < .3 ? .55 : 9), cover = (s, t) => (s < .1 ? .3 : s > .26 && s < .84 && ((t > .68 && t < .74) || (t > .58 && t < .64 && s < .66)) ? 9 : .7); box(p, [0, 0, 0], [1.14, 1.56, .3], { front: cover, back: .7, left: .5, right: (s, t) => (s < .12 || s > .88 ? .5 : (s * 7) % 1 < .3 ? .5 : 9), top: (s, t) => (t < .12 || t > .88 || s < .05 ? .5 : (t * 7) % 1 < .3 ? .5 : 9) }); return p; }, pitch: .3, turn: -.55, roll: -.08, sway: .4, size: 1, y: 0 },
+    bulb: { make: () => { const p = list(); lathe(p, [[.2, -.42], [.25, -.3], [.46, -.02], [.56, .22], [.54, .46], [.42, .68], [.22, .82], [0, .86]]); lathe(p, [[0, -.92], [.1, -.9], [.17, -.82], [.21, -.8], [.21, -.42]], { wave: (a, r, y) => [1 + .05 * Math.sin(y * 48), 0, 0, Math.sin(y * 48) > 0 ? .75 : .28] }); return p; }, pitch: .2, turn: 0, roll: .3, sway: .5, size: .98, y: .02 },
+    bottle: { make: () => { const p = list(); lathe(p, [[0, -.95], [.32, -.95], [.36, -.9], [.36, -.62]]); lathe(p, [[.365, -.62], [.365, .0]], { tone: 9 }); lathe(p, [[.36, 0], [.36, .16], [.28, .36], [.13, .52], [.125, .74]], { tone: .8 }); lathe(p, [[.16, .74], [.16, .96], [0, .97]], { tone: .4 }); face(p, [-.14, -.42, .372], [.28, 0, 0], [0, .06, 0], .1); face(p, [-.14, -.28, .372], [.28, 0, 0], [0, .06, 0], .1); return p; }, pitch: .18, turn: 0, roll: .16, sway: .5, size: 1, y: 0 },
+    plant: {
+      make: () => {
+        const p = list(); lathe(p, [[.26, -.94], [.36, -.42], [.42, -.42], [.43, -.28]], { tone: .72 }); lathe(p, [[.42, -.28], [0, -.3]], { tone: .25 });
+        for (let k = 0; k < 9; k++) { const a = k * 2.4, tall = 1.24 - k * .07, out = .22 + k * .062; for (let i = 0; i < 60; i++) { const t = i / 59, w = Math.sin(Math.min(1, t * 1.04) * Math.PI) ** .8 * .15, r = out * t * t * 1.5 + .03, y = -.3 + tall * (t - .32 * t * t * (.5 + k * .09)); for (let s = -1; s <= 1; s += STEP / .15) { const ca = Math.cos(a), sa = Math.sin(a); p.add(ca * r - sa * s * w, y + Math.abs(s) * .03, sa * r + ca * s * w, ca * -.5 - sa * s * .5, .8, sa * -.5 + ca * s * .5, Math.abs(s) < .14 ? .35 : 1, 1); } } }
+        return p;
+      }, pitch: .22, turn: 0, sway: .7, size: 1, y: -.02,
+    },
+    coins: { make: () => { const p = list(), T = .2, pile = (x, z, n) => { for (let i = 0; i < n; i++) { const at = [x + Math.sin(i * 2.7 + x * 9) * .05, -.72 + i * T, z]; lathe(p, [[.42, 0], [.42, .05]], { at, tone: .12 }); lathe(p, [[.42, .05], [.42, T]], { at, tone: 1.1 }); lathe(p, [[.42, T], [.34, T]], { at }); lathe(p, [[.34, T], [.3, T]], { at, tone: .3 }); lathe(p, [[.3, T], [0, T]], { at, tone: .85 }); } }; pile(-.5, 0, 7); pile(.42, -.2, 4); pile(.36, .72, 2); return p; }, pitch: .42, turn: 0, sway: .4, size: .98, y: .04 },
+    suitcase: { make: () => { const p = list(), strap = (s, t) => (Math.abs(s - .24) < .045 || Math.abs(s - .76) < .045 ? .22 : Math.abs(s - .5) < .1 && t > .84 ? .2 : 1); box(p, [0, -.14, 0], [1.6, 1.1, .42], { front: strap, back: strap, top: (s, t) => (Math.abs(s - .24) < .045 || Math.abs(s - .76) < .045 ? .22 : .8) }); tube(p, t => [Math.cos(Math.PI * t) * .26, .42 + Math.min(.2, Math.sin(Math.PI * t) * .3), 0], .045); return p; }, pitch: .25, turn: -.45, sway: .4, size: .98, y: -.02 },
+    parcel: { make: () => { const p = list(), tape = (s, t) => (Math.abs(s - .5) < .07 ? 9 : .72); box(p, [0, -.05, 0], [1.3, .96, 1.1], { top: tape, front: (s, t) => (Math.abs(s - .5) < .07 && t > .66 ? 9 : s > .62 && s < .92 && t > .1 && t < .36 ? ((t * 14) % 1 < .4 ? .12 : 9) : .85), tone: .8 }); return p; }, pitch: .45, turn: -.55, sway: .4, size: .96, y: 0 },
+    shirt: { make: () => { const p = list(); plate(p, (x, y) => { const a = Math.abs(x); if (y < .66 && y > -.86 && a < .5 && !(y > .5 && Math.hypot(x, y - .74) < .24)) return true; const u = a - .5; return u >= -.02 && u < .44 && y < .66 - u * .62 && y > .22 - u * .5 + Math.max(0, u - .3) * .3; }, .09, { puff: .22 }); return p; }, pitch: .12, turn: 0, sway: .6, size: 1, y: .08 },
+  };
+  const cache = new Map();
+  const get = name => { if (!cache.has(name)) cache.set(name, { ...OBJECTS[name], points: OBJECTS[name].make() }); return cache.get(name); };
+  /* a drawing that came with the pack: runs of cells on the fine grid; d is a dark detail, p a pale one, m the body */
+  function drawn(cells, soft) {
+    const flat = cells.replace(/([ dmp])(\d+)/g, (_, c, n) => c.repeat(+n)), G = STEP * .62, N = 60, S = 2 * N + 1, at = (x, y) => flat[(N - Math.round(y / G)) * S + Math.round(x / G) + N] ?? ' ';
+    const darker = (flat.match(/d/g) || []).length >= (flat.match(/p/g) || []).length, tones = { m: darker && flat.includes('d') ? 1.55 : flat.includes('p') ? .7 : 1.1, d: .07, p: 9 }, p = list();
+    plate(p, (x, y) => at(x, y) !== ' ', soft ? .2 : .1, { tone: (x, y) => tones[at(x, y)] ?? 1, puff: soft ? .26 : 0, fine: 1 });
+    return { points: p, pitch: .12, turn: 0, sway: .55, size: 1, y: 0 };
+  }
+  return { get, drawn, names: Object.keys(OBJECTS) };
+})();
+
+/* The pack: sealed foil sachets that open one by one. Reads #pack, needs nothing else, never touches the network.
+   Rules that keep it steady (each one answers a real bug, see README):
+   - one state, one place() that turns it into positions; nothing waits for an animation before it accepts a tap
+   - faces are printed once on canvases by one painter, so text cannot lose pieces and stills look like the screen
+   - a flip is one flat element turned to its edge, swapped there, and turned back: no two faces share a 3D space
+   - only transform and opacity move; only the front card is alive; movement depends on time, not on frame rate */
+(() => {
+  'use strict';
+  const pack = JSON.parse(document.getElementById('pack').textContent), { colors: C, words: T, cards } = pack;
+  const main = document.querySelector('main'), articles = [...main.querySelectorAll('.card')];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const W = 500, H = 700, SW = 520, SH = 772, PIC = 430, COLS = 72, ROWS = 39, GW = W / COLS, GH = PIC / ROWS, CELLS = COLS * ROWS;
+  const SANS = '"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif', SERIF = '"Times New Roman",Times,"Liberation Serif",serif', MONO = 'ui-monospace,Menlo,Consolas,"Liberation Mono",monospace';
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+  const canvas = (w, h) => { const c = el('canvas'); c.width = Math.round(w); c.height = Math.round(h); return c; };
+  const random = seed => () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t, ease = t => t * t * (3 - 2 * t);
+  const rgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
+  let seed = 7; for (const ch of pack.title + pack.year) seed = (Math.imul(seed, 31) + ch.charCodeAt(0)) >>> 0;
+
+  /* ---------- text: broken into lines and sized until it fits, whatever font the machine has ---------- */
+  function lines(x, text, width) {
+    const out = []; let line = '', glue = ''; // a line may also end after a hyphen, never inside a word
+    for (const part of text.replace(/(\d) (?=\S)/g, '$1\u00a0').replace(/(\p{L}{2}[-\u2013\u2014/])(?=\p{L}{2})/gu, '$1\u200b').match(/[^ \u200b]+[ \u200b]*/g) || ['']) {
+      const word = part.replace(/[ \u200b]+$/, ''), next = line + glue + word; if (line && x.measureText(next).width > width) { out.push(line); line = word; } else line = next; glue = part.endsWith(' ') ? ' ' : '';
+    }
+    out.push(line); return out;
+  }
+  const set = []; // how every block of text was set; the tests read it
+  function fit(x, text, font, { width, height, size, lead = 1.2, even = 0, name = '' }) {
+    for (let s = size; ; s -= Math.max(.5, s * .03)) {
+      x.font = font(s); let L = lines(x, text, width);
+      if (s > 8 && (L.length * s * lead > height || L.some(l => x.measureText(l).width > width) || (even && s > size * .7 && L.some(l => x.measureText(l).width < width * even)))) continue;
+      if (L.length > 1 && x.measureText(L[L.length - 1]).width < width * .34) { let w = width; while (w > width * .5) { const n = lines(x, text, w - 6); if (n.length > L.length || n.some(l => x.measureText(l).width > w - 6)) break; w -= 6; } L = lines(x, text, w); }
+      if (name) set.push({ name, size: s, wide: Math.max(...L.map(l => x.measureText(l).width)) / width, tall: L.length * s * lead / height });
+      return { size: s, lines: L, height: L.length * s * lead, draw: (X, Y) => { x.font = font(s); L.forEach((l, i) => x.fillText(l, X, Y + s * .8 + i * s * lead)); } };
+    }
+  }
+
+  /* ---------- foil: a sheet folded by chance, lit by one lamp from the upper left ---------- */
+  function foil(w, h) {
+    const r = random(seed), folds = Array.from({ length: 22 }, (_, i) => { const a = r() * Math.PI * 2; return [Math.cos(a), Math.sin(a), r() * .68, r(), (.1 + r() * .3) * (i < 5 ? 1.1 : .62)]; });
+    const soft = Array.from({ length: 6 }, () => [r() * 30 - 15, r() * 30 - 15, r() * 6, .06 + r() * .08]), sheets = [0, 1].map(() => new ImageData(w, h)), table = rgb(C.table).map(v => v / 255);
+    for (let j = 0, o = 0; j < h; j++) for (let i = 0; i < w; i++, o += 4) {
+      let x = i / h, y = j / h, a = 1, b = 0, c = 0, d = 1, gx = 0, gy = 0;
+      for (const [nx, ny, cx, cy, amp] of folds) {
+        const q = (x - cx) * nx + (y - cy) * ny, s = q < 0 ? -1 : 1, k = amp * s;
+        gx += k * (nx * a + ny * c); gy += k * (nx * b + ny * d);
+        if (q < 0) { x -= 2 * q * nx; y -= 2 * q * ny; const m = nx * a + ny * c, n = nx * b + ny * d; a -= 2 * nx * m; b -= 2 * nx * n; c -= 2 * ny * m; d -= 2 * ny * n; }
+      }
+      gx *= .5; gy *= .5;
+      for (const [fx, fy, ph, amp] of soft) { const q = Math.cos(i / h * fx + j / h * fy + ph) * amp; gx += q * fx / 9; gy += q * fy / 9; }
+      const v = j / h, edge = Math.min(v, 1 - v);
+      if (edge < .052) { gx = Math.sin(i / w * SW / 9.5 * Math.PI * 2) * .62 + gx * .25; gy *= .25; } else if (edge < .058) gy = v < .5 ? .9 : -.9;
+      const nz = 1 / Math.sqrt(1 + gx * gx + gy * gy), rx = -2 * nz * nz * gx, ry = -2 * nz * nz * gy;
+      for (let s = 0; s < 2; s++) { // what this spot of foil mirrors: a pale room, the lamp, a dark corner, the table
+        const m = rx * (s ? -.55 : .8) + ry * .6, lamp = clamp(1 - Math.hypot(rx - (s ? .45 : -.5), ry + .45) * 2.1), corner = ease(clamp((m - .22) * 2.6)), room = .7 + .13 * Math.sin(m * 11 + 1) - corner * .42;
+        const l = clamp(room + ease(lamp) * .5, .2, 1), warm = clamp((ry - .1) * 1.1 + corner * .35, 0, .6), D = sheets[s].data;
+        for (let q = 0; q < 3; q++) D[o + q] = 255 * l * mix(1, table[q], warm) * (q === 2 ? 1 : .985); D[o + 3] = 255;
+      }
+    }
+    return sheets.map(s => { const c = canvas(w, h); c.getContext('2d').putImageData(s, 0, 0); return c; });
+  }
+
+  /* ---------- letters: an atlas per colour, and a ramp sorted by how much ink each sign really has in this font ---------- */
+  const LETTERS = JSON.stringify([cards, T]).normalize('NFC').match(/\p{L}/gu).filter(ch => ch > '~');
+  const SIGNS = [...new Set([...Array.from({ length: 94 }, (_, i) => String.fromCharCode(33 + i)), ...LETTERS])].slice(0, 250), number = new Map(SIGNS.map((s, i) => [s, i + 1])), atlases = new Map();
+  const code = ch => number.get(ch) || 0; // 0 is an empty cell
+  function atlas(color, w, h) {
+    const key = color + w + 'x' + h; if (atlases.has(key)) return atlases.get(key);
+    const aw = Math.ceil(w), ah = Math.ceil(h), c = canvas(aw * SIGNS.length, ah), x = c.getContext('2d');
+    x.fillStyle = color; x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.font = `700 ${h * 1.02}px ${MONO}`;
+    SIGNS.forEach((s, i) => { x.save(); x.beginPath(); x.rect(i * aw, 0, aw, ah); x.clip(); x.fillText(s, i * aw + aw / 2, ah * .78); x.restore(); }); // no sign may reach into the next cell
+    const a = { c, aw, ah }; atlases.set(key, a); return a;
+  }
+  const ink = (() => {
+    const c = canvas(SIGNS.length * 16, 24), x = c.getContext('2d', { willReadFrequently: true }); x.font = `700 22px ${MONO}`; x.textAlign = 'center';
+    SIGNS.forEach((s, i) => x.fillText(s, i * 16 + 8, 18));
+    const d = x.getImageData(0, 0, c.width, 24).data, sum = new Float32Array(SIGNS.length);
+    for (let i = 3, p = 0; i < d.length; i += 4, p++) sum[((p % c.width) / 16) | 0] += d[i];
+    return sum;
+  })();
+  function ramp(text) {
+    const own = [...new Set(text.normalize('NFC'))].filter(ch => /\p{L}/u.test(ch) && code(ch) && ink[code(ch) - 1] > ink[code('+') - 1] * 1.05).slice(0, 9);
+    const set = [...new Set([...".,:;-~=+", ...own, ...'#%@&'])].map(code).sort((a, b) => ink[a - 1] - ink[b - 1]);
+    return [0, ...set];
+  }
+
+  /* ---------- pictures: fill two small grids, `sign` (which letter) and `hot` (which of two colours) ---------- */
+  function picture(card, dark) {
+    const p = card.picture, sign = new Uint8Array(CELLS), hot = new Uint8Array(CELLS), R = ramp(card.big + card.say), top = R.length - 1;
+    const put = (c, r, v, h = 0) => { if (c >= 0 && c < COLS && r >= 0 && r < ROWS) { sign[r * COLS + c] = v; hot[r * COLS + c] = h; } };
+    const tone = v => R[clamp(Math.ceil(v * top), 0, top)], write = (c, r, s, h) => [...s].forEach((ch, i) => put(c + i, r, code(ch), h));
+    if (p.object || p.cells) {
+      const o = p.cells ? Shapes.drawn(p.cells, p.soft) : Shapes.get(p.object), depth = new Float32Array(CELLS), light = new Float32Array(CELLS), S = PIC * .5 * o.size;
+      return { sign, hot, draw(t, look) {
+        sign.fill(0); hot.fill(0); depth.fill(-9);
+        const a = o.turn + (o.sway > 3 ? t * .55 : Math.sin(t * .55) * o.sway) + look * .5, ca = Math.cos(a), sa = Math.sin(a), cp = Math.cos(o.pitch), sp = Math.sin(o.pitch), cr = Math.cos(o.roll || 0), sr = Math.sin(o.roll || 0);
+        const D = o.points.drift, gap = D ? .15 + .05 * Math.sin(t * .9) : 0;
+        const project = (x, y, z) => { const x1 = x * ca + z * sa, z1 = z * ca - x * sa, y2 = y * cp - z1 * sp, z2 = z1 * cp + y * sp, x3 = x1 * cr - y2 * sr, y3 = y2 * cr + x1 * sr, f = 5 / (5 - z2); return [x3 * f, y3 * f, z2]; };
+        for (const q of o.points) {
+          let [x, y, z] = q; if (D) { const g = D[q[8]]; x += g[0] * gap; y += g[1] * gap; z += g[2] * gap; }
+          const [X, Y, Z] = project(x, y, z), c = Math.floor((W / 2 + (X + (o.x || 0)) * S) / GW), r = Math.floor((PIC / 2 + 8 - (Y + o.y) * S) / GH);
+          if (c < 0 || c >= COLS || r < 0 || r >= ROWS) continue; const i = r * COLS + c; if (Z <= depth[i]) continue;
+          let nx = q[3] * ca + q[5] * sa, nz = q[5] * ca - q[3] * sa, ny = q[4] * cp - nz * sp; nz = nz * cp + q[4] * sp; const m = nx * cr - ny * sr; ny = ny * cr + nx * sr; nx = m;
+          if (nz < 0) { if (!q[7] && !D) continue; nx = -nx; ny = -ny; nz = -nz; }
+          const l = Math.max(0, nx * -.5 + ny * .62 + nz * .6), rim = Math.max(0, nx * .85 - nz * .35); depth[i] = Z; light[i] = clamp(((dark ? .13 : .07) + .74 * l * l + .14 * l + .5 * l ** 12 + (dark ? .75 * rim : 0)) * q[6], .02, 1); if (q[6] > 2) light[i] = .82;
+        }
+        for (let i = 0; i < CELLS; i++) { // whatever lies behind a nearer edge gives up one cell, so shapes stay apart
+          if (depth[i] === -9) continue; const c = i % COLS, near = depth[i] + .17;
+          if ((c && depth[i - 1] > near) || (c < COLS - 1 && depth[i + 1] > near) || (i >= COLS && depth[i - COLS] > near) || (i < CELLS - COLS && depth[i + COLS] > near)) continue;
+          sign[i] = tone(dark ? .05 + light[i] * .95 : 1 - light[i] * .93);
+        }
+        if (o.steam) for (let k = 0; k < 3; k++) for (let j = 0; j < 26; j++) {
+          const y = .5 + j / 26 * .62, [X, Y] = project((k - 1) * .24 + Math.sin(y * 7 - t * 1.5 + k * 2) * .07 * (j / 13), y, 0), c = Math.floor((W / 2 + (X + (o.x || 0)) * S) / GW), r = Math.floor((PIC / 2 + 8 - (Y + o.y) * S) / GH);
+          if (r >= 0 && !sign[r * COLS + c]) put(c, r, tone(.36 * (1 - j / 30)));
+        }
+      } };
+    }
+    if (p.chart === 'year') return { sign, hot, draw(t) {
+      sign.fill(0); hot.fill(0); let n = 0;
+      for (let m = 0; m < 12; m++) {
+        write(3, 2 + m * 3, T.months[m], 0);
+        for (let d = 0, len = new Date(pack.year, m + 1, 0).getDate(); d < len; d++, n++) {
+          const v = p.levels[n], mark = n === p.mark; if (v === ' ' || v == null) continue;
+          const s = mark ? code('@') : tone(.1 + v / 9 * .8 + .07 * Math.sin(t * 1.6 - m * .5 - d * .25));
+          for (let k = 0; k < 4; k++) put(7 + d * 2 + (k & 1), 2 + m * 3 + (k >> 1), s, +mark);
+        }
+      }
+      if (p.mark >= 0) { const d = new Date(pack.year, 0, 1 + p.mark), c = 7 + (d.getDate() - 1) * 2, r = 2 + d.getMonth() * 3; for (let k = -1; k < 3; k++) { put(c + k, r - 1, code('-'), 1); put(c + k, r + 2, code('-'), 1); } for (const k of [0, 1]) { put(c - 1, r + k, code('|'), 1); put(c + 2, r + k, code('|'), 1); } }
+    } };
+    return { sign, hot, draw(t) { // one day, minute by minute
+      sign.fill(0); hot.fill(0); const n = Math.ceil(p.marks.length / 60), step = Math.floor((ROWS - 2) / n), r0 = Math.floor((ROWS - n * step) / 2) + 1;
+      for (let i = 0; i < p.marks.length; i++) {
+        const r = r0 + ((i / 60) | 0) * step, c = 8 + i % 60, v = +p.marks[i], quiet = i > p.gap[0] && i < p.gap[1];
+        if (i % 60 === 0) write(4, r, String(p.from + i / 60).padStart(2, '0'), 0);
+        if (i === p.gap[0] || i === p.gap[1]) for (let k = 0; k < step - 1; k++) put(c, r + k, code('@'), 1);
+        else if (v) for (let k = 0; k < step - 1; k++) put(c, r + k, tone(.62 + .16 * v + .1 * Math.sin(t * 1.4 + i * .09)), 0);
+        else if (!quiet) put(c, r + step - 2, code('.'), 0);
+        else if (((t * 9 + 4) | 0) % (p.gap[1] - p.gap[0] + 14) === i - p.gap[0]) put(c, r + step - 2, code('.'), 1);
+      }
+    } };
+  }
+  function print(x, pic, w, h, color, dark, was) {
+    const A = atlas(color, w, h), B = atlas(dark ? C.paper : C.hot, w, h);
+    for (let i = 0; i < CELLS; i++) {
+      const now = pic.sign[i] | pic.hot[i] << 8; if (was) { if (was[i] === now) continue; }
+      const c = i % COLS, r = (i / COLS) | 0, X = Math.round(c * w), Y = Math.round(r * h);
+      if (was) { x.fillRect(X, Y, Math.round((c + 1) * w) - X, Math.round((r + 1) * h) - Y); was[i] = now; }
+      const s = pic.sign[i]; if (s) { const a = pic.hot[i] ? B : A; x.drawImage(a.c, (s - 1) * a.aw, 0, a.aw, a.ah, X, Y, a.aw, a.ah); }
+    }
+  }
+
+  /* ---------- painters: 500 x 700 units, the same for the screen and for the pictures to share ---------- */
+  const dark = i => cards[i].last || i % 2 === 0, bold = s => `700 ${s}px ${SANS}`, plain = s => `400 ${s}px ${SANS}`, medium = s => `500 ${s}px ${SANS}`, book = s => `400 ${s}px ${SERIF}`;
+  const lit = i => (dark(i) ? C.table : C.ink);
+  function front(c, k, i) {
+    const x = c.getContext('2d'), d = cards[i], pic = node[i].pic; x.fillStyle = dark(i) ? C.ink : C.paper; x.fillRect(0, 0, c.width, c.height);
+    pic.draw(0, 0); print(x, pic, GW * k, GH * k, lit(i), dark(i));
+    x.setTransform(k, 0, 0, k, 0, 0); x.fillStyle = dark(i) ? C.paper : C.ink; if ('letterSpacing' in x) x.letterSpacing = '-0.035em';
+    // one line between the picture and the sentence; a word with a tail (y, g, p) moves up, or shrinks until it clears both
+    const word = d.big.replace(/ /g, '\u00a0'); let size = 150, big, base; do { big = fit(x, word, bold, { width: 440, height: 140, size, lead: .9 }); x.font = bold(big.size); const m = x.measureText(word); base = Math.min(545, 561 - m.actualBoundingBoxDescent); size = big.size - 2; if (base - m.actualBoundingBoxAscent >= 434) break; } while (size > 20);
+    set.push({ name: 'big', size: big.size, wide: x.measureText(word).width / 440, tall: 0 }); big.draw(26, base - big.size * .8);
+    if ('letterSpacing' in x) x.letterSpacing = '-0.012em';
+    fit(x, d.say, plain, { width: 436, height: 102, size: 27.5, lead: 1.2, name: 'say' }).draw(32, 571);
+  }
+  function back(c, k, i) {
+    const x = c.getContext('2d'), d = cards[i]; x.fillStyle = C.paper; x.fillRect(0, 0, c.width, c.height); x.setTransform(k, 0, 0, k, 0, 0); x.fillStyle = x.strokeStyle = C.ink; x.lineWidth = 1;
+    const head = fit(x, d.ask, book, { width: 436, height: 130, size: 42, lead: 1.08, name: 'title' }); head.draw(32, 34);
+    const foot = fit(x, d.source, book, { width: 436, height: 110, size: 20, lead: 1.25, name: 'source' }), low = 668 - foot.height, room = low - 26 - (34 + head.height + 24);
+    const lay = s => { // all rows in one size; a label may take several lines, a value never does
+      x.font = book(s); let tall = 0; const out = d.rows.map(([what, value]) => { const w = 416 - x.measureText(value).width, L = lines(x, what, w); tall += w < 140 || L.some(l => x.measureText(l).width > w) ? 1e6 : L.length * s * 1.15 + s * .62; return [L, value]; });
+      return { s, out, tall };
+    };
+    let r = lay(27); while (r.tall > room && r.s > 8) r = lay(r.s - .5);
+    set.push({ name: 'rows', size: r.s, wide: 0, tall: r.tall / room }); let y = low - 26 - r.tall; const rule = () => { x.beginPath(); x.moveTo(32, y); x.lineTo(468, y); x.stroke(); };
+    x.font = book(r.s); for (const [L, value] of r.out) { rule(); L.forEach((l, j) => x.fillText(l, 32, y + r.s * 1.12 + j * r.s * 1.15)); x.textAlign = 'right'; x.fillText(value, 468, y + r.s * 1.12); x.textAlign = 'left'; y += L.length * r.s * 1.15 + r.s * .62; }
+    rule(); foot.draw(32, low);
+  }
+  function sachet(x) { // the outline: straight sides, saw-toothed ends
+    const n = 40, s = SW / n; x.beginPath(); for (let i = 0; i <= n; i++) x.lineTo(i * s, i % 2 ? 0 : 7); for (let i = n; i >= 0; i--) x.lineTo(i * s, SH - (i % 2 ? 0 : 7)); x.closePath();
+  }
+  const LABEL = [48, 118, 424, 536];
+  function sleeve(c, k, i, side) {
+    const x = c.getContext('2d'), d = cards[i], [lx, ly, lw, lh] = LABEL; x.setTransform(k, 0, 0, k, 0, 0); x.save(); sachet(x); x.clip();
+    x.imageSmoothingQuality = 'high'; x.save(); if (i % 2) { x.translate(0, SH); x.scale(1, -1); } x.drawImage(sheets[side], 0, 0, SW, SH); x.restore();
+    if (side) { x.clearRect(lx, ly, lw, lh); x.restore(); return; }
+    x.fillStyle = d.last ? C.ink : C.paper; x.fillRect(lx, ly, lw, lh); x.fillStyle = d.last ? C.table : C.ink; if ('letterSpacing' in x) x.letterSpacing = '-0.035em';
+    fit(x, d.ask, medium, { width: lw - 52, height: lh - 130, size: 88, lead: 1, even: .42, name: 'ask' }).draw(lx + 26, ly + 28);
+    if ('letterSpacing' in x) x.letterSpacing = '-0.01em'; x.font = medium(24); x.fillText(T.of.replace('{n}', i + 1).replace('{all}', cards.length), lx + 28, ly + lh - 30);
+    x.restore();
+  }
+
+  /* ---------- the table ---------- */
+  const node = cards.map((d, i) => {
+    const card = articles[i], hit = el('button', 'hit'), body = el('div', 'body'), foilBox = el('div', 'sleeve'); hit.type = 'button';
+    card.querySelector('.words').setAttribute('aria-hidden', 'true'); card.append(body, foilBox, hit); card.classList.add('sealed');
+    return { i, card, hit, body, foilBox, pic: picture(d, dark(i)), front: null, back: null, open: false, turned: false, shown: false, flips: [] };
+  });
+  const live = el('canvas', 'live'), fx = el('canvas', 'burst'), say = el('p', 'words'), bar = el('div', 'bar'); fx.hidden = true; say.setAttribute('aria-live', 'polite');
+  const button = (cls, text, fn) => { const b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); bar.append(b); return b; };
+  const prev = button('prev', T.back, () => go(-1)), save = button('save', T.save, () => share(at)), all = button('all', T.all, () => spread(!wide)), next = button('next', T.next, () => go(1));
+  main.append(fx, bar, say); document.documentElement.classList.add('on');
+  let at = 0, wide = false, w = 0, h = 0, dpr = 1, sheets = null;
+
+  function measure() {
+    const vw = document.documentElement.clientWidth, vh = main.clientHeight && !wide ? main.clientHeight : innerHeight;
+    const nw = Math.round(Math.min(430, vw * .83, (vh - 176) / 1.54)), nd = Math.min(devicePixelRatio || 1, 3); if (nw === w && nd === dpr) return false;
+    w = nw; h = w * 1.4; dpr = nd; main.style.setProperty('--w', w + 'px'); main.style.setProperty('--h', h + 'px'); return true;
+  }
+  /* prints a card's canvases when it is first needed, or again when its size changed */
+  function ready(n) {
+    const k = w * dpr / W, c = (fn, W0, H0, scale, ...a) => { const q = canvas(W0 * scale, H0 * scale); fn(q, scale, n.i, ...a); return q; };
+    if (!n.open && !n.foil) { n.foil = c(sleeve, SW, SH, Math.min(k, 2 * w / W), 0); n.foilBox.replaceChildren(n.foil); }
+    if (n.i === at && !n.open && !n.glint) { n.glint = c(sleeve, SW, SH, w / W, 1); n.glint.className = 'glint'; n.foilBox.append(n.glint); }
+    if ((n.open || n.i === at) && !n.front) { n.front = c(front, W, H, k); n.back = c(back, W, H, k); n.body.replaceChildren(n.front, n.back); side(n); }
+  }
+  function side(n) { n.front.hidden = n.shown; n.back.hidden = !n.shown; if (live.parentNode === n.body) live.hidden = n.shown; }
+
+  function place() {
+    const vw = document.documentElement.clientWidth, vh = innerHeight, N = cards.length, X = vw / 2 - w / 2, roomy = vw >= 900;
+    let tall = 0, spots;
+    if (wide) {
+      const cols = vw >= 900 ? Math.ceil(N / 2) : vw >= 600 ? 3 : 2, rows = Math.ceil(N / cols), gap = roomy ? 26 : 16, side = roomy ? 48 : 18;
+      const cw = Math.min((vw - side * 2 - gap * (cols - 1)) / cols, roomy ? (vh - 190 - gap * 2) / rows / 1.54 : 999), row = cw * 1.54 + gap * .4; tall = 76 + row * rows + 92;
+      const y0 = Math.max(76, (vh - 92 - row * rows) / 2);
+      spots = i => { const r = (i / cols) | 0, inRow = r === rows - 1 ? N - cols * r : cols, x = vw / 2 + (i % cols - (inRow - 1) / 2) * (cw + gap); return [x - w / 2, y0 + row * (r + .5) - h / 2, ((i * 37) % 7 - 3) * .4, cw / w]; };
+    } else {
+      const Y = 64 + (main.clientHeight - 64 - 78 - h) / 2;
+      spots = i => { const k = i - at; return k === 0 ? [X, Y, 0, 1] : k > 0 ? [X + Math.min(k, 3) * 5, Y + Math.min(k, 3) * 4, [0, 1.7, -1.4, 2.9][Math.min(k, 3)], 1] : roomy ? [vw / 2 - w / 2 - Math.min(vw * .34, w * 1.15), Y + h * .1, -7 + (i * 53 % 9), .52] : [-w * 1.5, Y + 30, -12, 1]; };
+    }
+    main.style.height = wide ? Math.max(tall, vh) + 'px' : '';
+    node.forEach((n, i) => {
+      const k = i - at, [x, y, r, s] = spots(i), c = n.card.classList, gone = !wide && (k > 3 || k < (roomy ? -3 : 0));
+      n.card.style.transform = `translate(${x}px,${y}px) rotate(${r}deg) scale(${s})`; n.card.style.zIndex = wide ? 1 + i : k < 0 ? 30 + i : 20 - k;
+      c.toggle('gone', gone); c.toggle('front', !wide && k === 0); c.toggle('sealed', !n.open); c.toggle('lit', wide || k === 0 || k === -1);
+      n.card.inert = !wide && k !== 0; if (!gone) ready(n);
+      const d = cards[i]; n.hit.setAttribute('aria-label', `${T.of.replace('{n}', i + 1).replace('{all}', N)}. ` + (!n.open ? `${d.ask} ${T.open}` : n.turned ? `${d.rows.map(q => q.join(' ')).join('. ')}. ${d.source}` : `${d.big} ${d.say}`));
+      if (n.foilBox.hidden !== n.open) n.foilBox.hidden = n.open;
+    });
+    prev.hidden = save.hidden = next.hidden = wide; prev.disabled = at === 0; save.disabled = !node[at].open; all.textContent = wide ? T.one : T.all;
+    awake();
+  }
+
+  /* ---------- actions: each one changes the state, then place() ---------- */
+  function press(n) {
+    if (wide) { at = n.i; spread(false); return; }
+    if (n.i !== at) return;
+    if (!n.open) { unseal(n); return; }
+    if (performance.now() - n.openedAt > 500) turn(n); // the second half of a double tap must not hide what just opened
+  }
+  function unseal(n) {
+    const box = n.hit.getBoundingClientRect(), foil = n.foil; ready(n); n.open = true; n.openedAt = performance.now(); n.foil = n.glint = null; alive(n, true);
+    if (!calm.matches) burst(n, box, foil); place(); n.foilBox.replaceChildren(); say.textContent = `${cards[n.i].big} ${cards[n.i].say}`;
+    setTimeout(() => { if (node[at + 1]) ready(node[at + 1]); }, 900);
+  }
+  async function turn(n) {
+    n.turned = !n.turned; for (const a of n.flips.splice(0)) a.finish(); lean(n); place(); if (n.shown === n.turned) return;
+    const go = (from, to, ms, easing) => { const a = n.body.animate([{ transform: `perspective(${w * 3.2}px) rotateY(${from}deg)` }, { transform: `perspective(${w * 3.2}px) rotateY(${to}deg)` }], { duration: calm.matches ? 0 : ms, easing }); n.flips = [a]; return a.finished; };
+    const s = n.turned ? 1 : -1; await go(0, 90 * s, 170, 'cubic-bezier(.5,0,.9,.6)'); n.shown = n.turned; side(n); awake();
+    if (!n.flips[0] || n.flips[0].playState === 'finished') go(-90 * s, 0, 260, 'cubic-bezier(.1,.5,.3,1)');
+  }
+  function go(step) {
+    if (wide) return; const to = at + step; if (to < 0) return; if (to >= cards.length) { spread(true); return; }
+    const focused = document.activeElement?.closest?.('.card'); if (node[at].turned) turn(node[at]); lean(node[at]); at = to; place(); if (focused) node[at].hit.focus({ preventScroll: true });
+  }
+  function spread(on) { if (node[at].turned) turn(node[at]); lean(node[at]); wide = on; place(); scrollTo({ top: 0, behavior: 'instant' }); if (!on) node[at].hit.focus({ preventScroll: true }); }
+
+  /* pointer: the flat .hit receives everything, the .body inside only leans */
+  let drag = null, look = 0;
+  function lean(n, x = 0, y = 0) { const t = x || y ? `perspective(${w * 3.2}px) rotateX(${-y * 7}deg) rotateY(${x * 9}deg)` : ''; n.body.style.transform = n.foilBox.style.transform = t; look = x; if (!x && !y) n.card.classList.remove('near'); }
+  for (const n of node) {
+    n.hit.addEventListener('click', e => { if (n.moved && e.detail) { n.moved = false; return; } press(n); });
+    n.hit.addEventListener('pointerdown', e => { n.moved = false; if (!wide && n.i === at && e.button === 0) drag = { n, id: e.pointerId, x: e.clientX, t: e.timeStamp, dx: 0, base: n.card.style.transform }; });
+    n.hit.addEventListener('pointermove', e => {
+      if (drag && drag.id === e.pointerId) {
+        drag.dx = e.clientX - drag.x; if (!n.moved && Math.abs(drag.dx) < 9) return;
+        if (!n.moved) { n.moved = true; n.hit.setPointerCapture(e.pointerId); n.card.classList.add('held'); lean(n); }
+        n.card.style.transform = `translate(${drag.dx}px,0) ${drag.base} rotate(${drag.dx / 45}deg)`; return;
+      }
+      if (e.pointerType !== 'mouse' || calm.matches || wide || n.i !== at || n.flips.some(a => a.playState === 'running')) return;
+      const x = clamp(e.offsetX / n.hit.offsetWidth) - .5, y = clamp(e.offsetY / n.hit.offsetHeight) - .5; n.card.classList.add('near'); lean(n, x, y); n.card.style.setProperty('--glint', clamp(.5 + x * 1.3).toFixed(2));
+    });
+    const drop = e => { if (!drag || drag.id !== e.pointerId) return; const { dx, t } = drag; drag = null; n.card.classList.remove('held'); if (!n.moved) return; const flick = Math.abs(dx) / Math.max(1, e.timeStamp - t) > .5 && Math.abs(dx) > 24, far = Math.abs(dx) > w * .24; if (e.type === 'pointerup' && (far || flick) && (dx < 0 || at > 0)) go(dx < 0 ? 1 : -1); else place(); };
+    n.hit.addEventListener('pointerup', drop); n.hit.addEventListener('pointercancel', drop); n.hit.addEventListener('pointerleave', () => { if (!drag) lean(n); });
+  }
+  addEventListener('keydown', e => { if (e.metaKey || e.ctrlKey || e.altKey) return; if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); });
+
+  /* ---------- the one living picture, and the burst; one loop that sleeps when neither needs it ---------- */
+  let alivePic = null, storm = null, raf = 0, seenLook = 0;
+  function alive(n, fresh) {
+    const k = w * Math.min(dpr, 2) / W; live.width = Math.round(GW * k) * COLS; live.height = Math.round(GH * k) * ROWS; live.hidden = n.shown; n.body.append(live);
+    const r = random(n.i * 99 + 5), wait = Float32Array.from({ length: CELLS }, (_, i) => { const c = i % COLS / COLS - .5, q = (i / COLS | 0) / ROWS - .5; return .3 + Math.hypot(c, q) * .5 + r() * .22; });
+    alivePic = { n, x: live.getContext('2d'), was: new Uint16Array(CELLS), start: performance.now(), wait, fresh: fresh && !calm.matches, last: -99 };
+    alivePic.x.fillStyle = dark(n.i) ? C.ink : C.paper; alivePic.x.fillRect(0, 0, live.width, live.height); step(performance.now(), true);
+  }
+  function step(now, force) {
+    const a = alivePic; if (!force && now - a.last < 40) return; a.last = now; const t = (now - a.start) / 1000, { sign, hot } = a.n.pic; seenLook = mix(seenLook, look, .25);
+    a.n.pic.draw(calm.matches ? 0 : Math.max(0, t - (a.fresh ? .9 : 0)), seenLook);
+    if (a.fresh) { if (t > 1.3) a.fresh = false; else for (let i = 0; i < CELLS; i++) { if (t < a.wait[i]) sign[i] = 0; else if (sign[i] && t < a.wait[i] + .13) { sign[i] = 1 + (Math.random() * 90 | 0); hot[i] = 1; } } }
+    print(a.x, a.n.pic, live.width / COLS, live.height / ROWS, lit(a.n.i), dark(a.n.i), a.was);
+  }
+  function awake() {
+    const n = node[at], want = !wide && n.open && !n.shown; if (want && (!alivePic || alivePic.n !== n)) alive(n, false); else if (!want && alivePic && (wide || alivePic.n !== n)) { live.remove(); alivePic = null; }
+    if (!raf && !document.hidden && (storm || (want && !calm.matches))) raf = requestAnimationFrame(loop);
+  }
+  function loop(now) { raf = 0; if (storm && !storm(now)) { storm = null; fx.hidden = true; } if (alivePic && !alivePic.n.shown && !calm.matches) step(now); awake(); }
+  document.addEventListener('visibilitychange', awake);
+
+  /* the foil tears into shards, letters fly out of it, and some of them come back to print the picture */
+  function burst(n, box, foil) {
+    const small = innerWidth < 700, q = small ? Math.min(dpr, 1.5) : Math.min(dpr, 1.25), kind = n.i % 7, r = random((Math.random() * 1e9) | 0), x = fx.getContext('2d'), d = cards[n.i];
+    fx.hidden = false; fx.width = innerWidth * q; fx.height = innerHeight * q; const cx = box.left + box.width / 2, cy = box.top + box.height / 2, start = performance.now();
+    const sw = box.width * 1.04, sh = box.height * 1.103, sx = cx - sw / 2, sy = cy - sh / 2, nx = 7, ny = 11, P = [], size = clamp(box.width / 26, 11, 17);
+    const fly = (px, py, light) => { // where a piece is t seconds after the tear; every card tears its own way
+      const a = Math.atan2(py - cy, px - cx) + (r() - .5) * .5, far = Math.hypot(px - cx, py - cy) / box.width, u = (px - sx) / sw, v = (py - sy) / sh, s = box.width * (light ? 1.2 : 1), row = Math.floor(v * 11), z = r();
+      const go = (vx, vy, g = 1.5, late = 0, k = 2.4) => t => { t = Math.max(0, t - late); const e = (1 - Math.exp(-k * t)) / k; return [px + vx * s * e, py + vy * s * e + g * s * t * t * .5]; };
+      if (kind === 0) return go(Math.cos(a) * (1.2 + z * 2.6), Math.sin(a) * (1.2 + z * 2.6) - .8);
+      if (kind === 1) { const w0 = 2.6 + z, r0 = Math.hypot(px - cx, py - cy); return t => { const b = a + w0 * t * 1.7, R = r0 + s * (t * .7 + t * t * 1.5); return [cx + Math.cos(b) * R, cy + Math.sin(b) * R * .9]; }; }
+      if (kind === 2) return go((z - .5) * .9, -.5 - z * .7, 3.6, (1 - v) * .16);
+      if (kind === 3) return go((row % 2 ? 1 : -1) * (2.4 + z * 1.6), -.1, .5, row * .018);
+      if (kind === 4) return go((u - .5) * .9 + (z - .5) * .4, -1.7 - z * 2, .7, u * .16, 1.6);
+      if (kind === 5) return go(Math.cos(a) * (1.8 + far * 2.4), Math.sin(a) * (1.8 + far * 2.4), .2);
+      return t => { const e = clamp(t / .24), k = ease(e) * .8; if (t < .24) return [mix(px, cx, k), mix(py, cy, k)]; const p0 = [mix(px, cx, .8), mix(py, cy, .8)], m = (1 - Math.exp(-2.6 * (t - .24))) / 2.6, sp = 2 + z * 3.4; return [p0[0] + Math.cos(a) * sp * s * m, p0[1] + Math.sin(a) * sp * s * m]; };
+    };
+    for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) P.push({ at: fly(sx + (i + .5) * sw / nx, sy + (j + .5) * sh / ny), src: [i * foil.width / nx, j * foil.height / ny, foil.width / nx, foil.height / ny], w: sw / nx + .6, h: sh / ny + .6, spin: (r() - .5) * 9, tumble: 5 + r() * 9, end: .75 + r() * .45 });
+    const letters = [...new Set((d.big + d.say).normalize('NFC'))].map(code).filter(Boolean), inks = [C.ink, C.paper, C.hot].map(c => atlas(c, size * .62 * q, size * q)), home = [];
+    n.pic.draw(0, 0); n.pic.sign.forEach((s, i) => { if (s) home.push(i); }); const pr = box.width / W;
+    for (let i = 0, N = small ? 150 : 320; i < N; i++) {
+      const px = box.left + r() * box.width, py = box.top + r() * box.height, back = i % 5 < 3 && home.length ? home[(r() * home.length) | 0] : -1;
+      P.push({ at: fly(px, py, 1), s: letters[(r() * letters.length) | 0], a: inks[back >= 0 ? (dark(n.i) ? 2 : 0) : (r() * 3) | 0], end: .7 + r() * .6, home: back < 0 ? null : [box.left + (back % COLS + .5) * GW * pr, box.top + ((back / COLS | 0) + .5) * GH * pr], from: .22 + r() * .16 });
+    }
+    storm = now => {
+      const t = (now - start) / 1000; x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, fx.width, fx.height); let left = 0;
+      for (const p of P) {
+        if (t > p.end) continue; left++; let [X, Y] = p.at(t);
+        if (p.src) { const f = Math.cos(t * p.tumble), grow = clamp((p.end - t) / .25); x.setTransform(q * Math.cos(p.spin * t) * f * grow, q * Math.sin(p.spin * t) * f * grow, -q * Math.sin(p.spin * t) * grow, q * Math.cos(p.spin * t) * grow, X * q, Y * q); x.drawImage(foil, ...p.src, -p.w / 2, -p.h / 2, p.w, p.h); continue; }
+        x.setTransform(1, 0, 0, 1, 0, 0); if (p.home) { const e = ease(clamp((t - p.from) / (p.end - p.from))); X = mix(X, p.home[0], e); Y = mix(Y, p.home[1], e); }
+        x.globalAlpha = clamp((p.end - t) / .2) * clamp(t / .06); x.drawImage(p.a.c, (p.s - 1) * p.a.aw, 0, p.a.aw, p.a.ah, X * q - p.a.aw / 2, Y * q - p.a.ah / 2, p.a.aw, p.a.ah); x.globalAlpha = 1;
+      }
+      return left > 0;
+    };
+  }
+
+  /* ---------- a 1080 x 1920 picture of a card, by the same painters ---------- */
+  function still(i, open = true) { // open: true = the front, 'back' = the back, false = still sealed
+    const c = canvas(1080, 1920), x = c.getContext('2d'), k = 1.66, L = 125, Y = 372; x.fillStyle = C.table; x.fillRect(0, 0, 1080, 1920); if (!sheets) sheets = foil(FOIL[0], FOIL[1]);
+    x.fillStyle = C.ink; x.font = medium(44); if ('letterSpacing' in x) x.letterSpacing = '-0.01em'; const year = x.measureText(pack.year).width; fit(x, pack.title, medium, { width: 1080 - L * 2 - year - 40, height: 60, size: 44, lead: 1, name: 'pack' }).draw(L, 300 - 44 * .8); x.font = medium(44); x.textAlign = 'right'; x.fillText(pack.year, 1080 - L, 300); x.textAlign = 'left';
+    const s = canvas(SW * k, SH * k); sleeve(s, k, i, 0); const lay = (img, X, Y0, w0, h0, turn) => { x.save(); x.translate(X + w0 / 2, Y0 + h0 / 2); x.rotate(turn); x.shadowColor = C.shade; x.shadowBlur = 50; x.shadowOffsetX = 12; x.shadowOffsetY = 34; x.drawImage(img, -w0 / 2, -h0 / 2, w0, h0); x.restore(); };
+    if (!open) { lay(s, L - 8, Y - 8, SW * k * .982, SH * k * .982, 0); return c; }
+    const f = canvas(W * k, H * k); (open === 'back' ? back : front)(f, k, i); const g = canvas(W * k, H * k), y = g.getContext('2d'); y.beginPath(); y.roundRect ? y.roundRect(0, 0, g.width, g.height, 18 * k) : y.rect(0, 0, g.width, g.height); y.clip(); y.drawImage(f, 0, 0);
+    lay(g, L, Y, W * k, H * k, 0); return c;
+  }
+  function share(i) {
+    still(i).toBlob(async blob => {
+      const name = `${pack.title} ${pack.year} ${i + 1}.png`.replace(/[^\p{L}\p{N}. -]/gu, ''), file = new File([blob], name, { type: 'image/png' });
+      if (matchMedia('(pointer:coarse)').matches && navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+      const a = el('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    }, 'image/png');
+  }
+
+  /* ---------- start ---------- */
+  const FOIL = [390, 579]; sheets = foil(FOIL[0], FOIL[1]);
+  if (location.hash === '#stills') { document.body.replaceChildren(el('pre', '', JSON.stringify([still(0, false), ...cards.map((_, i) => still(i)), ...cards.map((_, i) => still(i, 'back'))].map(c => c.toDataURL('image/png'))))); return; }
+  measure(); main.classList.add('still');
+  node.forEach((n, i) => { n.card.style.transform = `translate(${main.clientWidth / 2 - w / 2}px,${-h * 1.4}px) rotate(${i % 2 ? 9 : -7}deg)`; });
+  void main.offsetWidth; main.classList.remove('still');
+  if (!calm.matches) node.forEach((n, i) => { n.card.style.transitionDelay = `${Math.max(0, Math.min(3, cards.length - 1) - i) * 90}ms`; });
+  place(); setTimeout(() => { for (const n of node) n.card.style.transitionDelay = ''; main.classList.add('ready'); }, calm.matches ? 0 : 650);
+  let later = 0; addEventListener('resize', () => { clearTimeout(later); later = setTimeout(() => {
+    main.classList.add('still'); if (measure()) { for (const n of node) { n.foil = n.glint = n.front = n.back = null; if (!n.open) n.foilBox.replaceChildren(); } atlases.clear(); live.remove(); alivePic = null; }
+    place(); void main.offsetWidth; main.classList.remove('still');
+  }, 120); });
+  window.__pack = { still, set, dev: { picture, print, GW, GH, C }, get state() { return { at, wide, open: node.map(n => n.open), turned: node.map(n => n.turned) }; } };
+})();
+
+</script>
+</body>
+</html>
