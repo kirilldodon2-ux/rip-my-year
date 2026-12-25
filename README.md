@@ -1,6 +1,6 @@
 # Unwrap My Year
 
-**Give your agent the files from your year. Get back a pack of sealed foil cards that tear open one by one.** A skill for Claude Code, Codex, Cursor and other AI agents. For a shop, a studio, a freelancer or a person.
+**Give your agent the files from your year. Get back a pack of sealed foil cards that tear open one by one.** A skill for Claude Code, Codex, Cursor, Antigravity, Copilot, Gemini CLI and other AI agents. For a shop, a studio, a freelancer or a person.
 
 ![Two packs being opened, a café's and a translator's. The foil bursts into pieces, letters gather into a cup of coffee, the card turns over and shows where the number comes from.](media/demo.gif)
 
@@ -41,6 +41,7 @@ It needs Node 22 and asks which of your agents should get the skill. The skill i
 | Claude Code | `.claude/skills/unwrap-my-year/` |
 | Codex | `.agents/skills/unwrap-my-year/` |
 | Cursor | `.agents/skills/unwrap-my-year/` or `.cursor/skills/unwrap-my-year/` |
+| Antigravity, GitHub Copilot, Gemini CLI, OpenCode, Windsurf | `.agents/skills/unwrap-my-year/` |
 | Other agents with skills | the folder named in their documentation |
 | Local models and anything else | anywhere, then say "Read unwrap-my-year/SKILL.md and follow it" |
 
