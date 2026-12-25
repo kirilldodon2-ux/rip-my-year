@@ -4,6 +4,8 @@
 
 ![Two packs being opened, a café's and a translator's. The foil bursts into pieces, letters gather into a cup of coffee, the card turns over and shows where the number comes from.](media/demo.gif)
 
+**[Tear one open](https://kirilldodon2-ux.github.io/unwrap-my-year/)** · [another one](https://kirilldodon2-ux.github.io/unwrap-my-year/comma-desk.html)
+
 It is not a report. The café in this example sold 58,751 cups, and nobody will remember that. They will remember that it was once silent for 47 minutes, and that a dog broke one of the 31 cups.
 
 Free for personal use, study and teaching. For business or client work, [write to me](mailto:hello@dodon.one).
@@ -71,10 +73,8 @@ The build cannot catch everything. Numbers written as words on a card, the reaso
 
 Everything in them is invented, and the scripts that invented it are in [tools](tools).
 
-- **Pigeon Hour, a café:** [its files](skills/unwrap-my-year/examples/coffee-shop/data), [pack.json](skills/unwrap-my-year/examples/coffee-shop/pack.json), [the page](skills/unwrap-my-year/examples/coffee-shop/pack.html)
-- **The Comma Desk, a translator:** [the files](skills/unwrap-my-year/examples/freelancer/data), [pack.json](skills/unwrap-my-year/examples/freelancer/pack.json), [the page](skills/unwrap-my-year/examples/freelancer/pack.html)
-
-GitHub shows the pages as code. Download one and open it in a browser.
+- **Pigeon Hour, a café:** [its files](skills/unwrap-my-year/examples/coffee-shop/data), [pack.json](skills/unwrap-my-year/examples/coffee-shop/pack.json), [the finished pack](https://kirilldodon2-ux.github.io/unwrap-my-year/)
+- **The Comma Desk, a translator:** [the files](skills/unwrap-my-year/examples/freelancer/data), [pack.json](skills/unwrap-my-year/examples/freelancer/pack.json), [the finished pack](https://kirilldodon2-ux.github.io/unwrap-my-year/comma-desk.html)
 
 ## Use it without an agent
 
