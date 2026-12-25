@@ -1,7 +1,7 @@
 interface:
-  display_name: "Rip My Year"
+  display_name: "Unwrap My Year"
   short_description: "Anyone's year as sealed foil cards that tear open"
   icon_small: "./assets/icon.svg"
   icon_large: "./assets/icon.svg"
   brand_color: "#ffc4e3"
-  default_prompt: "Use $rip-my-year to turn the files in this folder into cards about our year."
+  default_prompt: "Use $unwrap-my-year to turn the files in this folder into cards about our year."

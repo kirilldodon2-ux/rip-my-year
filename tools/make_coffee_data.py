@@ -3,7 +3,7 @@
 import csv, datetime as dt, random
 from pathlib import Path
 
-out = Path(__file__).resolve().parent.parent / "skills/rip-my-year/examples/coffee-shop/data"
+out = Path(__file__).resolve().parent.parent / "skills/unwrap-my-year/examples/coffee-shop/data"
 r = random.Random(2026)
 FIRST = "flat white + cinnamon bun"
 OTHER = ["flat white", "filter", "cappuccino + croissant", "espresso", "oat latte", "two filters", "tea"]

@@ -1,4 +1,4 @@
-# Rip My Year
+# Unwrap My Year
 
 **Give your agent the files from your year. Get back a pack of sealed foil cards that tear open one by one.** A skill for Claude Code, Codex, Cursor and other AI agents. For a shop, a studio, a freelancer or a person.
 
@@ -11,7 +11,7 @@ Free for personal use, study and teaching. For business or client work, [write t
 ## Install
 
 ```sh
-npx skills add kirilldodon2-ux/rip-my-year
+npx skills add kirilldodon2-ux/unwrap-my-year
 ```
 
 It needs Node 22 and asks which of your agents should get the skill. The skill itself needs only Python 3.9 or newer. Then ask your agent:
@@ -28,19 +28,19 @@ It needs Node 22 and asks which of your agents should get the skill. The skill i
 **Claude Code plugin**
 
 ```
-/plugin marketplace add kirilldodon2-ux/rip-my-year
-/plugin install rip-my-year@rip-my-year
+/plugin marketplace add kirilldodon2-ux/unwrap-my-year
+/plugin install unwrap-my-year@unwrap-my-year
 ```
 
-**By hand.** Copy the [skills/rip-my-year](skills/rip-my-year) folder into your project:
+**By hand.** Copy the [skills/unwrap-my-year](skills/unwrap-my-year) folder into your project:
 
 | Agent | Where |
 | --- | --- |
-| Claude Code | `.claude/skills/rip-my-year/` |
-| Codex | `.agents/skills/rip-my-year/` |
-| Cursor | `.agents/skills/rip-my-year/` or `.cursor/skills/rip-my-year/` |
+| Claude Code | `.claude/skills/unwrap-my-year/` |
+| Codex | `.agents/skills/unwrap-my-year/` |
+| Cursor | `.agents/skills/unwrap-my-year/` or `.cursor/skills/unwrap-my-year/` |
 | Other agents with skills | the folder named in their documentation |
-| Local models and anything else | anywhere, then say "Read rip-my-year/SKILL.md and follow it" |
+| Local models and anything else | anywhere, then say "Read unwrap-my-year/SKILL.md and follow it" |
 
 </details>
 
@@ -71,20 +71,20 @@ The build cannot catch everything. Numbers written as words on a card, the reaso
 
 Everything in them is invented, and the scripts that invented it are in [tools](tools).
 
-- **Pigeon Hour, a café:** [its files](skills/rip-my-year/examples/coffee-shop/data), [pack.json](skills/rip-my-year/examples/coffee-shop/pack.json), [the page](skills/rip-my-year/examples/coffee-shop/pack.html)
-- **The Comma Desk, a translator:** [the files](skills/rip-my-year/examples/freelancer/data), [pack.json](skills/rip-my-year/examples/freelancer/pack.json), [the page](skills/rip-my-year/examples/freelancer/pack.html)
+- **Pigeon Hour, a café:** [its files](skills/unwrap-my-year/examples/coffee-shop/data), [pack.json](skills/unwrap-my-year/examples/coffee-shop/pack.json), [the page](skills/unwrap-my-year/examples/coffee-shop/pack.html)
+- **The Comma Desk, a translator:** [the files](skills/unwrap-my-year/examples/freelancer/data), [pack.json](skills/unwrap-my-year/examples/freelancer/pack.json), [the page](skills/unwrap-my-year/examples/freelancer/pack.html)
 
 GitHub shows the pages as code. Download one and open it in a browser.
 
 ## Use it without an agent
 
 ```sh
-python3 skills/rip-my-year/scripts/build.py pack.json --list   # the facts, counted again
-python3 skills/rip-my-year/scripts/build.py pack.json          # the page
-python3 skills/rip-my-year/scripts/stills.py pack.html         # all cards as pictures, needs Chrome, Chromium or Edge
+python3 skills/unwrap-my-year/scripts/build.py pack.json --list   # the facts, counted again
+python3 skills/unwrap-my-year/scripts/build.py pack.json          # the page
+python3 skills/unwrap-my-year/scripts/stills.py pack.html         # all cards as pictures, needs Chrome, Chromium or Edge
 ```
 
-[Every field of pack.json](skills/rip-my-year/references/pack.md): six to ten cards, five colours, 23 things made of letters, two charts, and any simple SVG as a picture. Buttons are ready in English, Russian and German. For another language in Latin, Cyrillic or Greek letters, a few short button words need translating.
+[Every field of pack.json](skills/unwrap-my-year/references/pack.md): six to ten cards, five colours, 23 things made of letters, two charts, and any simple SVG as a picture. Buttons are ready in English, Russian and German. For another language in Latin, Cyrillic or Greek letters, a few short button words need translating.
 
 ## Why it does not flicker
 
@@ -106,7 +106,7 @@ It is tested in Chrome and in Playwright's WebKit, the engine behind Safari. It 
 python3 tests/test_build.py
 npm install --no-save playwright && npx playwright install webkit
 export PW="$PWD/node_modules/playwright"
-node tests/check.cjs skills/rip-my-year/examples/coffee-shop/pack.html
+node tests/check.cjs skills/unwrap-my-year/examples/coffee-shop/pack.html
 ```
 
 The browser checks use the Chrome on your computer and Playwright's WebKit. [AGENTS.md](AGENTS.md) lists the rest.

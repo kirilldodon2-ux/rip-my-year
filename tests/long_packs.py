@@ -1,7 +1,7 @@
 """Writes three packs with the longest texts the build lets through, in English, Russian and German, for texts.cjs.  python3 tests/long_packs.py <folder>"""
 import json, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent / "skills/rip-my-year"
+ROOT = Path(__file__).resolve().parent.parent / "skills/unwrap-my-year"
 sys.path.insert(0, str(ROOT / "scripts"))
 import build
 

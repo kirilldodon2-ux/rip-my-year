@@ -1,5 +1,5 @@
 ---
-name: rip-my-year
+name: unwrap-my-year
 description: Turn anyone's year into a pack of sealed foil cards that tear open one by one, in one offline HTML file. Use when a person, freelancer, shop, café or small team wants a year in review, a yearly recap, an annual summary people will enjoy, or "a wrapped" for their own work, from any material they have (CSV exports, JSON, notes, a pasted list), even if they only ask what was interesting about their year. The build recounts every number from their files and refuses invented or private ones. Not for dashboards, financial reports or slide decks.
 license: PolyForm-Noncommercial-1.0.0
 compatibility: Needs Python 3.9 or newer, nothing to install. The result opens in any current browser without internet.
@@ -8,7 +8,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# Rip My Year
+# Unwrap My Year
 
 You find six to ten true, surprising facts in someone's year and write them into one `pack.json`. A tested engine turns that file into the cards. You never write HTML, CSS or layout: if a card looks wrong, change its words.
 

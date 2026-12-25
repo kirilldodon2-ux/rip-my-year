@@ -1,7 +1,7 @@
 """The build must refuse bad content, and say why in words a person understands.  python3 tests/test_build.py"""
 import copy, json, shutil, sys, tempfile, unittest
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent / "skills/rip-my-year"
+ROOT = Path(__file__).resolve().parent.parent / "skills/unwrap-my-year"
 sys.path.insert(0, str(ROOT / "scripts"))
 import build, facts
 

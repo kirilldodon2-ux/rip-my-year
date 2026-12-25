@@ -1,10 +1,10 @@
-# Rip My Year, notes for agents
+# Unwrap My Year, notes for agents
 
-**Using it for someone:** read [skills/rip-my-year/SKILL.md](skills/rip-my-year/SKILL.md) and follow it. It is plain Markdown, so it works without skill or plugin support. You fill one `pack.json` and, when no ready picture fits, draw a simple SVG next to it. Do not write or change the page's code.
+**Using it for someone:** read [skills/unwrap-my-year/SKILL.md](skills/unwrap-my-year/SKILL.md) and follow it. It is plain Markdown, so it works without skill or plugin support. You fill one `pack.json` and, when no ready picture fits, draw a simple SVG next to it. Do not write or change the page's code.
 
 **Changing this repository:**
 
-- `skills/rip-my-year/` is what people install. Keep it self-contained: no links to files outside it, no dependencies.
+- `skills/unwrap-my-year/` is what people install. Keep it self-contained: no links to files outside it, no dependencies.
 - One state decides everything on screen (`place()` in `engine.js`). Do not add a second place that shows, hides or moves cards.
 - Animate only `transform` and `opacity`, only on the front card. One shadow per card, never on text.
 - Motion is counted from time, never from frames.

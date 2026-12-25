@@ -1,7 +1,7 @@
 """Invents a year of a one-person translation desk. Nobody and nothing here is real. Same numbers on every run."""
 import csv, datetime as dt, random
 from pathlib import Path
-r = random.Random(11); out = Path(__file__).resolve().parent.parent / "skills/rip-my-year/examples/freelancer/data"; out.mkdir(parents=True, exist_ok=True)
+r = random.Random(11); out = Path(__file__).resolve().parent.parent / "skills/unwrap-my-year/examples/freelancer/data"; out.mkdir(parents=True, exist_ok=True)
 def write(name, head, rows):
     with open(out / name, "w", newline="", encoding="utf-8") as f: w = csv.writer(f); w.writerow(head); w.writerows(rows)
 
